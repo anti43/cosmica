@@ -6,8 +6,10 @@
   <title>Andreas Weber | Balkon-PV 2.000 Wp, Lokales EMS &amp; Energie-Monitoring in Trier</title>
   <meta name="description" content="Unabhängige Beratung, Planung und Einrichtung in Trier &amp; remote: Balkonkraftwerk 2.000 Wp mit Speicher, PV-Überschussladen mit evcc &amp; Home Assistant sowie lokales Energie-Monitoring ohne Cloud-Zwang.">
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.weber-energiemanagement.de/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://www.weber-energiemanagement.de/">
   <meta property="og:title" content="Andreas Weber – Energiemanagement &amp; Automatisierungstechnik | Trier">
   <meta property="og:description" content="Balkon-PV richtig planen und Energie lokal steuern – auf Ihrer eigenen Hardware, ohne Cloud-Zwang. Vor Ort im Raum Trier oder remote.">
   <link rel="stylesheet" href="styles.css">
@@ -16,6 +18,7 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Andreas Weber – Energiemanagement & Automatisierungstechnik",
+    "url": "https://www.weber-energiemanagement.de/",
     "description": "Unabhängige Beratung, Planung und Einrichtung für Balkon-PV (2.000 Wp / 800 W + Speicher), lokales Energiemanagement (evcc, Home Assistant), PV-Überschussladen und gewerbliches Energie-Monitoring.",
     "areaServed": [
       { "@type": "City", "name": "Trier" },
@@ -50,7 +53,8 @@
       <nav class="nav-desktop" aria-label="Hauptnavigation">
         <ul class="nav-list">
           <li><a class="nav-link" href="#leistungen">Leistungen</a></li>
-          <li><a class="nav-link" href="#ablauf">Ablauf</a></li>
+          <li><a class="nav-link" href="anwendungen.html">Anwendungen</a></li>
+          <li><a class="nav-link" href="technik.html">Technik &amp; Systeme</a></li>
           <li><a class="nav-link" href="#ueber-mich">Über mich</a></li>
           <li><a class="nav-link" href="#faq">FAQ</a></li>
         </ul>
@@ -70,7 +74,8 @@
     <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile Navigation">
       <ul class="nav-mobile-list">
         <li><a class="nav-mobile-link" href="#leistungen">Leistungen</a></li>
-        <li><a class="nav-mobile-link" href="#ablauf">Ablauf</a></li>
+        <li><a class="nav-mobile-link" href="anwendungen.html">Anwendungen</a></li>
+        <li><a class="nav-mobile-link" href="technik.html">Technik &amp; Systeme</a></li>
         <li><a class="nav-mobile-link" href="#ueber-mich">Über mich</a></li>
         <li><a class="nav-mobile-link" href="#faq">FAQ</a></li>
       </ul>
@@ -87,7 +92,7 @@
             Balkon-PV richtig planen und Energie lokal steuern.
           </h1>
           <p class="hero-subtitle">
-            Ich plane 2.000-Wp-Balkonkraftwerke mit Speicher, richte PV-Überschussladen mit evcc oder Home Assistant ein und baue lokales Energie-Monitoring für Betriebe. Alles läuft auf Ihrer eigenen Hardware ohne Cloud-Zwang. Vor Ort im Raum Trier oder remote.
+            Ich baue lokales Energie- und Zustandsmonitoring für Betriebe, richte PV-Überschussladen mit evcc oder Home Assistant ein und plane 2.000-Wp-Balkonkraftwerke mit Speicher für Privathaushalte. Alles läuft auf Ihrer eigenen Hardware ohne Cloud-Zwang. Vor Ort im Raum Trier oder remote.
           </p>
           <div class="hero-actions">
             <a class="btn btn--primary" href="#kontakt">Unverbindlich anfragen</a>
@@ -98,7 +103,7 @@
         <ul class="trust-bar" aria-label="Eckpunkte">
           <li class="trust-item">
             <span class="trust-mark" aria-hidden="true">/01</span>
-            <span>Unabhängig, kein Verkauf, keine Provision</span>
+            <span>100 % herstellerunabhängige Beratung</span>
           </li>
           <li class="trust-item">
             <span class="trust-mark" aria-hidden="true">/02</span>
@@ -118,7 +123,7 @@
         <div class="section-head">
           <h2 id="leistungen-heading" class="section-title">Leistungen</h2>
           <p class="section-lead">
-            Beratung, Planung und Einrichtung für Privathaushalte und kleine Betriebe. Ich verkaufe keine Geräte und bin an keinen Hersteller gebunden.
+            Beratung, Planung und Einrichtung für Privathaushalte und kleine Betriebe – herstellerunabhängig, transparent und genau passend zu Ihrer Situation.
           </p>
         </div>
 
@@ -151,7 +156,7 @@
             <span class="service-num" aria-hidden="true">03</span>
             <h3 class="service-title">Energie- &amp; Zustandsmonitoring (Gewerbe / KMU)</h3>
             <p class="service-desc">
-              Auslesen von Stromzählern über Modbus, Lastgängen, Temperaturen (z. B. Kühlräume, Lager, Gärtanks) und Anlagenzuständen. Darstellung in übersichtlichen Dashboards mit Benachrichtigungen über Node-RED oder Grafana auf eigener Industrie-Hardware wie einem Revolution Pi. Auf Wunsch inkl. einfacher Logik für unkritische Hilfsprozesse.
+              Auslesen von Stromzählern über Modbus, Lastgängen, Temperaturen (z. B. Kühlräume, Lager, Gärtanks) und Anlagenzuständen. Darstellung in übersichtlichen Dashboards mit Benachrichtigungen über Node-RED oder Grafana auf eigener Industrie-Hardware wie einem Revolution Pi – auf Wunsch inklusive smarter Steuerung für Lüftung, Beleuchtung oder Pumpen.
             </p>
             <div class="service-footer">
               <span class="service-price service-price--custom">Individuelles Festpreisangebot nach kurzem Erst-Check</span>
@@ -175,44 +180,45 @@
         <aside class="zero-cloud-box" aria-labelledby="zero-cloud-heading">
           <div class="zero-cloud-head">
             <h3 id="zero-cloud-heading" class="zero-cloud-title">
-              Schutz vor Fernabschaltung &amp; Cloud-Ausfällen: Ihre PV-Anlage bleibt unter Ihrer Kontrolle.
+              Volle Kontrolle ohne Cloud-Zwang: Ihre PV-Anlage bleibt in Ihrer Hand.
             </h3>
-            <a class="service-cta" href="#kontakt" data-select-topic="Zero-Cloud-PV / Schutz vor Fernabschaltung">Anfragen &rarr;</a>
+            <a class="service-cta" href="#kontakt" data-select-topic="Zero-Cloud-PV / Lokale Steuerung">Anfragen &rarr;</a>
           </div>
           <p class="zero-cloud-text">
-            Viele moderne Wechselrichter, Speicher und Wallboxen kommunizieren dauerhaft mit außereuropäischen Hersteller-Clouds. Fällt ein Server aus, stellt ein Anbieter seinen Dienst ein oder entstehen Sicherheitslücken durch Fernzugriffe, verlieren Sie im schlimmsten Fall Kontrolle oder Daten. Mit einem sauberen Zero-Cloud-Setup trennen wir Ihre Energiekomponenten auf Netzwerkebene konsequent vom Internet – und ersetzen die Hersteller-App durch lokales Monitoring und lokale Steuerung direkt in Ihrem eigenen Heimnetz. So minimieren Sie die Angriffsfläche für Cyberangriffe und unkontrollierte Fernabschaltungen, ohne auf Komfort zu verzichten.
+            Viele moderne Wechselrichter, Speicher und Wallboxen laufen ab Werk über fremde Hersteller-Clouds. Mit einem sauberen Zero-Cloud-Setup bleiben Ihre Energiekomponenten direkt in Ihrem eigenen Heimnetz – Sie nutzen ein übersichtliches lokales Dashboard statt einer fremden Cloud-App, behalten volle Datenhoheit und steuern Ihre Anlage zuverlässig weiter, auch ohne Cloud-Anbindung.
           </p>
           <ul class="zero-cloud-points">
             <li class="zero-cloud-point">
               <svg class="zero-cloud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                <line x1="9" y1="9" x2="15" y2="15"></line>
-                <line x1="15" y1="9" x2="9" y2="15"></line>
+                <polyline points="9 12 11 14 15 10"></polyline>
               </svg>
-              <span><strong>Netzwerk-Abschottung:</strong> Wechselrichter &amp; Speicher telefonieren nicht mehr ins Internet (Router-Regeln / lokales Netz)</span>
+              <span><strong>Volle Kontrolle im Heimnetz:</strong> Wechselrichter &amp; Speicher bleiben sauber im eigenen Router abgeschottet – ohne Cloud-Abhängigkeit.</span>
             </li>
             <li class="zero-cloud-point">
               <svg class="zero-cloud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
               </svg>
-              <span><strong>Volle Transparenz offline:</strong> Live-Daten, Ertrag und Steuerung laufen lokal über Modbus/LAN statt Hersteller-Cloud</span>
+              <span><strong>Live-Daten direkt lokal:</strong> Ertrag, Verbrauch und Steuerung laufen zuverlässig über Modbus/LAN auf Ihrem eigenen Dashboard.</span>
             </li>
             <li class="zero-cloud-point">
               <svg class="zero-cloud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="11" width="18" height="11" rx="1"></rect>
                 <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
               </svg>
-              <span><strong>Unterwegs sicher erreichbar:</strong> Auf Wunsch Einrichtung eines direkten, verschlüsselten VPN-Zugangs über Ihren bestehenden Router (z.&nbsp;B. WireGuard auf einer FRITZ!Box). So greifen Sie per Smartphone von überall auf Home Assistant, evcc oder lokale Wechselrichter-Daten zu – ganz ohne Hersteller-Cloud, ohne offene Ports und ohne monatliche Abo-Kosten.</span>
+              <span><strong>Unterwegs sicher erreichbar:</strong> Per verschlüsseltem Router-VPN (z.&nbsp;B. WireGuard auf einer FRITZ!Box) haben Sie Home Assistant, evcc und Ihre Anlage jederzeit am Smartphone im Blick – ohne Cloud-Abo.</span>
             </li>
           </ul>
-          <p class="zero-cloud-note">
-            Hinweis: Es handelt sich um eine netzwerkseitige Abkopplung zur Reduzierung externer Angriffsflächen, nicht um eine IT-Sicherheitszertifizierung. Eventuelle Hersteller-Vorgaben für erweiterte Online-Garantien sowie gesetzliche Vorgaben zur Netzbetreiber-Steuerbarkeit (z.&nbsp;B. über Smart-Meter-Gateway) prüft der Betreiber vorab eigenverantwortlich.
-          </p>
         </aside>
 
         <p class="pricing-note" role="note">
           Alle genannten Preise sind Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung). Gewerbliche Projekte werden individuell nach Aufwand oder als Festpreis angeboten. Anfahrt im Raum Trier nach Absprache.
         </p>
+
+        <div class="section-links">
+          <a class="section-link" href="anwendungen.html">Konkrete Anwendungsbeispiele ansehen &rarr;</a>
+          <a class="section-link" href="technik.html">Eingesetzte Technik &amp; Systeme ansehen &rarr;</a>
+        </div>
       </div>
     </section>
 
@@ -244,7 +250,7 @@
             <span class="step-number">03</span>
             <h3 class="step-title">Einkaufsliste &amp; Einrichtung</h3>
             <p class="step-desc">
-              Fertige, CE-zertifizierte Komponenten und Montagematerial bestellen Sie direkt im Handel, ohne Aufschlag und mit voller Garantie. Bei EMS- oder Monitoring-Projekten richte ich danach die Software ein.
+              Die abgestimmten Komponenten und Halterungen bestellen Sie direkt selbst zum besten Marktpreis mit voller Herstellergarantie. Bei EMS- oder Monitoring-Projekten richte ich danach die Software ein.
             </p>
           </li>
 
@@ -259,15 +265,38 @@
       </div>
     </section>
 
-    <!-- 5. Abgrenzung -->
-    <section class="section" aria-labelledby="grenzen-heading">
+    <!-- 5. Warum mit mir? -->
+    <section id="warum-mit-mir" class="section" aria-labelledby="warum-heading">
       <div class="container">
-        <aside class="scope-box" aria-labelledby="grenzen-heading">
-          <h2 id="grenzen-heading" class="scope-title">Was ich mache – und was nicht</h2>
-          <p class="scope-text">
-            Ich biete ausschließlich unabhängige Beratung, Planung, Datenauswertung sowie die Software-Einrichtung auf kundeneigener, CE-zertifizierter Fertighardware an. Ich verkaufe weder Hardware noch Montagematerial, montiere keine Anlagen und erstelle keine statischen Nachweise zu Tragfähigkeit oder Windlast. Arbeiten an 230/400-V-Anlagen (Anschluss, Umbau, Instandhaltung, VDE-Prüfung) gehören immer in die Hände eines eingetragenen Elektrofachbetriebs – für eine reguläre Balkon-PV ist im Regelfall kein Elektriker nötig. Bei gewerblichen Anlagen greife ich nicht in Maschinen-Sicherheitskreise ein.
-          </p>
-        </aside>
+        <div class="section-head">
+          <h2 id="warum-heading" class="section-title">Warum mit mir?</h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <span class="why-num" aria-hidden="true">01</span>
+            <h3 class="why-title">Echt unabhängig</h3>
+            <p class="why-desc">
+              Als unabhängiger Berater empfehle ich nur die Technik, die für Ihren Fall wirklich sinnvoll ist – ohne Herstellerbindung und ohne Verkaufsdruck.
+            </p>
+          </article>
+
+          <article class="why-card">
+            <span class="why-num" aria-hidden="true">02</span>
+            <h3 class="why-title">Ihr System, Ihre Daten</h3>
+            <p class="why-desc">
+              Alles läuft lokal bei Ihnen zu Hause oder im Betrieb – ohne Cloud-Abo und mit allen Admin-Zugängen in Ihrer Hand.
+            </p>
+          </article>
+
+          <article class="why-card">
+            <span class="why-num" aria-hidden="true">03</span>
+            <h3 class="why-title">Praxis statt Theorie</h3>
+            <p class="why-desc">
+              Staatlich geprüfter Elektrotechniker, Energieelektroniker und Softwareentwickler – verständliche Lösungen, die im Alltag zuverlässig laufen.
+            </p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -298,9 +327,6 @@
             <p>
               In vielen Projekten klemmt es an der Schnittstelle zwischen Elektrotechnik und IT: Die Hardware hängt an der Wand, aber Zähler, Speicher, Wallbox und Stromtarif reden nicht sauber miteinander oder hängen an einer Hersteller-Cloud. Genau solche Systeme plane und richte ich mit offenen Standards und lokaler Software ein.
             </p>
-            <p>
-              Die Tätigkeit übe ich nebenberuflich aus – vor Ort in der Region Trier (Mosel, Eifel) sowie deutschlandweit remote, Termine nach Absprache.
-            </p>
 
             <dl class="about-specs">
               <div class="about-spec-row">
@@ -325,8 +351,178 @@
       </div>
     </section>
 
-    <!-- 7. FAQ -->
-    <section id="faq" class="section" aria-labelledby="faq-heading">
+    <!-- 7. Beispiel-Dashboards -->
+    <section id="dashboards" class="section" aria-labelledby="dashboards-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="dashboards-heading" class="section-title">So sehen die Dashboards in der Praxis aus</h2>
+          <p class="section-lead">
+            Zwei typische Beispiele für lokale Oberflächen – übersichtlich auf Desktop, Tablet und Smartphone, direkt in Ihrem eigenen Netz.
+          </p>
+        </div>
+
+        <div class="dashboards-grid">
+          <!-- Beispiel 1: Grafana (Betrieb / Gewerbe) -->
+          <figure class="dash-card">
+            <div class="dash-window dash-window--grafana" aria-label="Beispielansicht eines Grafana-Dashboards für Betriebe">
+              <div class="dash-bar">
+                <span class="dash-bar-left">
+                  <span class="dash-dot" aria-hidden="true"></span>
+                  <span>Grafana · Betrieb &amp; Kühlräume</span>
+                </span>
+                <span class="dash-badge">Beispielansicht</span>
+              </div>
+              <div class="dash-body">
+                <div class="dash-kpis">
+                  <div class="dash-kpi">
+                    <span class="dash-kpi-label">Gesamtlast</span>
+                    <span class="dash-kpi-val dash-val--green">28,4 kW</span>
+                    <span class="dash-kpi-sub">Limit 35 kW · OK</span>
+                  </div>
+                  <div class="dash-kpi">
+                    <span class="dash-kpi-label">Kühlraum 1</span>
+                    <span class="dash-kpi-val dash-val--blue">3,8 °C</span>
+                    <span class="dash-kpi-sub">Soll 2–5 °C</span>
+                  </div>
+                  <div class="dash-kpi">
+                    <span class="dash-kpi-label">Kühlraum 2</span>
+                    <span class="dash-kpi-val dash-val--blue">4,2 °C</span>
+                    <span class="dash-kpi-sub">Soll 2–5 °C</span>
+                  </div>
+                </div>
+
+                <div class="dash-panel">
+                  <div class="dash-panel-head">
+                    <span>Leistungsverlauf 24h (Modbus-Zähler)</span>
+                    <span class="dash-panel-meta">Ø 19,2 kW · Max 31,6 kW</span>
+                  </div>
+                  <svg class="dash-chart" viewBox="0 0 420 118" role="img" aria-label="Grafana Leistungsverlauf über 24 Stunden mit Lastspitzen-Grenzwert">
+                    <defs>
+                      <linearGradient id="graf-fill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#73bf69" stop-opacity="0.32"></stop>
+                        <stop offset="100%" stop-color="#73bf69" stop-opacity="0.02"></stop>
+                      </linearGradient>
+                    </defs>
+                    <!-- Gridlines -->
+                    <line x1="28" y1="16" x2="412" y2="16" stroke="#2c3235" stroke-width="1"></line>
+                    <line x1="28" y1="44" x2="412" y2="44" stroke="#2c3235" stroke-width="1"></line>
+                    <line x1="28" y1="72" x2="412" y2="72" stroke="#2c3235" stroke-width="1"></line>
+                    <line x1="28" y1="98" x2="412" y2="98" stroke="#2c3235" stroke-width="1"></line>
+                    <!-- Threshold 35 kW -->
+                    <line x1="28" y1="24" x2="412" y2="24" stroke="#ff9830" stroke-width="1" stroke-dasharray="4 3"></line>
+                    <text x="336" y="20" fill="#ff9830" font-size="8.5" font-family="ui-monospace, monospace">Warnung 35 kW</text>
+                    <!-- Y Labels -->
+                    <text x="2" y="19" fill="#8e96a0" font-size="8.5" font-family="ui-monospace, monospace">40</text>
+                    <text x="2" y="47" fill="#8e96a0" font-size="8.5" font-family="ui-monospace, monospace">25</text>
+                    <text x="2" y="75" fill="#8e96a0" font-size="8.5" font-family="ui-monospace, monospace">10</text>
+                    <text x="8" y="100" fill="#8e96a0" font-size="8.5" font-family="ui-monospace, monospace">0</text>
+                    <!-- Area & Line -->
+                    <path d="M28,84 L62,82 L96,80 L126,64 L156,42 L188,36 L220,48 L252,32 L286,38 L318,46 L350,62 L382,74 L412,56 L412,98 L28,98 Z" fill="url(#graf-fill)"></path>
+                    <polyline points="28,84 62,82 96,80 126,64 156,42 188,36 220,48 252,32 286,38 318,46 350,62 382,74 412,56" fill="none" stroke="#73bf69" stroke-width="2" stroke-linejoin="round"></polyline>
+                    <!-- X Labels -->
+                    <text x="28" y="112" fill="#8e96a0" font-size="8.5" font-family="ui-monospace, monospace">00:00</text>
+                    <text x="120" y="112" fill="#8e96a0" font-size="8.5" font-family="ui-monospace, monospace">06:00</text>
+                    <text x="212" y="112" fill="#8e96a0" font-size="8.5" font-family="ui-monospace, monospace">12:00</text>
+                    <text x="304" y="112" fill="#8e96a0" font-size="8.5" font-family="ui-monospace, monospace">18:00</text>
+                    <text x="386" y="112" fill="#8e96a0" font-size="8.5" font-family="ui-monospace, monospace">Jetzt</text>
+                  </svg>
+                </div>
+
+                <div class="dash-status-row">
+                  <span>Alarmierung (Handy / E-Mail) bei &gt; 6 °C oder Lastspitze</span>
+                  <span class="dash-pill-ok">AKTIV</span>
+                </div>
+              </div>
+            </div>
+            <figcaption class="dash-caption">
+              <strong>Grafana (Gewerbe &amp; KMU):</strong> Stromzähler, Lastspitzen und Kühlraum-Temperaturen mit Langzeitverlauf und sofortiger Warnmeldung aufs Handy.
+            </figcaption>
+          </figure>
+
+          <!-- Beispiel 2: Home Assistant (Privathaushalt) -->
+          <figure class="dash-card">
+            <div class="dash-window dash-window--ha" aria-label="Beispielansicht eines Home-Assistant-Dashboards für Privathaushalte">
+              <div class="dash-bar">
+                <span class="dash-bar-left">
+                  <span class="dash-dot" aria-hidden="true"></span>
+                  <span>Home Assistant · Energie &amp; PV</span>
+                </span>
+                <span class="dash-badge">Beispielansicht</span>
+              </div>
+              <div class="dash-body">
+                <div class="dash-kpis">
+                  <div class="dash-kpi">
+                    <span class="dash-kpi-label">PV-Leistung</span>
+                    <span class="dash-kpi-val dash-val--ha-solar">3,42 kW</span>
+                    <span class="dash-kpi-sub">Heute 18,6 kWh</span>
+                  </div>
+                  <div class="dash-kpi">
+                    <span class="dash-kpi-label">Speicher</span>
+                    <span class="dash-kpi-val dash-val--ha-batt">84 %</span>
+                    <span class="dash-kpi-sub">+1,20 kW lädt</span>
+                  </div>
+                  <div class="dash-kpi">
+                    <span class="dash-kpi-label">Netzbezug</span>
+                    <span class="dash-kpi-val dash-val--ha-grid">0,00 kW</span>
+                    <span class="dash-kpi-sub">Autarkie 96 %</span>
+                  </div>
+                </div>
+
+                <div class="dash-panel">
+                  <div class="dash-panel-head">
+                    <span>Solarertrag &amp; Hausverbrauch (Heute)</span>
+                    <span class="dash-panel-meta">Haus 0,48 kW · Wallbox 1,74 kW</span>
+                  </div>
+                  <svg class="dash-chart" viewBox="0 0 420 118" role="img" aria-label="Home Assistant Tagesverlauf von Solarertrag und Hausverbrauch">
+                    <defs>
+                      <linearGradient id="ha-solar-fill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.34"></stop>
+                        <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.03"></stop>
+                      </linearGradient>
+                    </defs>
+                    <!-- Gridlines -->
+                    <line x1="28" y1="16" x2="412" y2="16" stroke="#e4e9ee" stroke-width="1"></line>
+                    <line x1="28" y1="44" x2="412" y2="44" stroke="#e4e9ee" stroke-width="1"></line>
+                    <line x1="28" y1="72" x2="412" y2="72" stroke="#e4e9ee" stroke-width="1"></line>
+                    <line x1="28" y1="98" x2="412" y2="98" stroke="#e4e9ee" stroke-width="1"></line>
+                    <!-- Y Labels -->
+                    <text x="4" y="19" fill="#5a6772" font-size="8.5" font-family="ui-monospace, monospace">4 kW</text>
+                    <text x="4" y="47" fill="#5a6772" font-size="8.5" font-family="ui-monospace, monospace">2 kW</text>
+                    <text x="4" y="75" fill="#5a6772" font-size="8.5" font-family="ui-monospace, monospace">1 kW</text>
+                    <text x="14" y="100" fill="#5a6772" font-size="8.5" font-family="ui-monospace, monospace">0</text>
+                    <!-- Solar Bell Curve -->
+                    <path d="M28,98 C72,96 112,72 152,42 C188,18 228,16 266,34 C308,54 348,84 412,96 L412,98 Z" fill="url(#ha-solar-fill)"></path>
+                    <path d="M28,98 C72,96 112,72 152,42 C188,18 228,16 266,34 C308,54 348,84 412,96" fill="none" stroke="#d97706" stroke-width="2"></path>
+                    <!-- Consumption Line -->
+                    <polyline points="28,88 76,86 116,78 156,64 196,52 236,48 276,56 316,74 360,82 412,86" fill="none" stroke="#16493f" stroke-width="1.8" stroke-dasharray="4 2"></polyline>
+                    <!-- Legend -->
+                    <text x="292" y="21" fill="#c97a00" font-size="8.5" font-family="ui-monospace, monospace">― PV</text>
+                    <text x="330" y="21" fill="#16493f" font-size="8.5" font-family="ui-monospace, monospace">-- Verbrauch</text>
+                    <!-- X Labels -->
+                    <text x="28" y="112" fill="#5a6772" font-size="8.5" font-family="ui-monospace, monospace">06:00</text>
+                    <text x="120" y="112" fill="#5a6772" font-size="8.5" font-family="ui-monospace, monospace">10:00</text>
+                    <text x="212" y="112" fill="#5a6772" font-size="8.5" font-family="ui-monospace, monospace">14:00</text>
+                    <text x="304" y="112" fill="#5a6772" font-size="8.5" font-family="ui-monospace, monospace">18:00</text>
+                    <text x="382" y="112" fill="#5a6772" font-size="8.5" font-family="ui-monospace, monospace">22:00</text>
+                  </svg>
+                </div>
+
+                <div class="dash-status-row">
+                  <span>Wallbox (evcc): Lädt automatisch mit PV-Überschuss</span>
+                  <span class="dash-pill-pv">PV-MODUS</span>
+                </div>
+              </div>
+            </div>
+            <figcaption class="dash-caption">
+              <strong>Home Assistant (Privathaushalt):</strong> PV-Anlage, Speicher, Stromzähler und Wallbox lokal im Blick – ohne Hersteller-Cloud, per VPN auch unterwegs.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section id="faq" class="section section--alt" aria-labelledby="faq-heading">
       <div class="container">
         <div class="section-head">
           <h2 id="faq-heading" class="section-title">Häufige Fragen</h2>
@@ -334,66 +530,52 @@
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-question">Warum kaufe ich Hardware und Halterungen selbst?</summary>
+            <summary class="faq-question">Wie läuft es mit Montage und Anmeldung bei einer Balkon-PV?</summary>
             <div class="faq-answer">
-              Weil Sie so die volle Herstellergarantie direkt beim Händler haben, keinen Handelsaufschlag zahlen und sicher sein können, dass meine Empfehlung an keinen Hersteller gebunden ist.
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">Montieren Sie mein Balkonkraftwerk auch?</summary>
-            <div class="faq-answer">
-              Nein. Nach dem Termin vor Ort bekommen Sie die fertige Einkaufsliste inklusive passendem Befestigungsmaterial und ein Konzept für Speicher und Zähleranbindung. Montage sowie Prüfung von Statik oder Vermieter-Zustimmung erledigen Sie selbst oder über einen Fachbetrieb. Die Registrierung im Marktstammdatenregister ist kostenfrei und kann selbst durchgeführt werden – auf Wunsch unterstütze ich Sie dabei.
+              Nach dem Vor-Ort-Termin bekommen Sie eine fertige Einkaufsliste inklusive passender Halterung sowie ein klares Konzept für Speicher und Zähleranbindung. Die Befestigung lässt sich meist einfach selbst oder mit einem Handwerker vor Ort umsetzen – und bei der kostenfreien Anmeldung im Marktstammdatenregister unterstütze ich Sie auf Wunsch gerne.
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-question">Läuft das Energiemanagement auch ohne Hersteller-Cloud?</summary>
             <div class="faq-answer">
-              Ja. Ich setze gezielt auf lokale Software wie evcc, Home Assistant oder Grafana im eigenen Netzwerk.
+              Ja. Ich setze gezielt auf offene, lokale Software wie Home Assistant, evcc oder Grafana direkt in Ihrem eigenen Netzwerk – ohne Cloud-Zwang und ohne laufendes Abo.
             </div>
           </details>
 
           <details class="faq-item">
-            <summary class="faq-question">Kann meine PV-Anlage wirklich ohne Internet laufen – und was ist mit Firmware-Updates oder Garantie?</summary>
+            <summary class="faq-question">Funktioniert meine PV-Anlage auch ohne Internet – und was ist mit Updates?</summary>
             <div class="faq-answer">
-              Technisch erzeugen Wechselrichter und Speicher Strom komplett unabhängig vom Internet. Durch die lokale Anbindung (z.&nbsp;B. über Modbus) behalten Sie alle Messwerte und Steuerungsfunktionen ohne Hersteller-Cloud. Für gezielte Firmware-Updates zeige ich Ihnen, wie Sie den Zugang kurzzeitig selbst freigeben. Vor der Abschottung prüfen wir kurz, ob Ihr Hersteller für eine freiwillige Garantieverlängerung eine Cloud-Verbindung verlangt.
+              Ja, Wechselrichter und Speicher arbeiten unabhängig vom Internet. Durch die lokale Anbindung (z.&nbsp;B. über Modbus) behalten Sie alle Live-Daten und Steuerungen direkt im Heimnetz. Für gelegentliche Firmware-Updates zeige ich Ihnen einfach, wie Sie den Zugang bei Bedarf kurz freigeben.
             </div>
           </details>
 
           <details class="faq-item">
-            <summary class="faq-question">Kann ich meine PV-Daten und mein Energiemanagement unterwegs trotzdem am Smartphone sehen?</summary>
+            <summary class="faq-question">Kann ich meine PV-Daten unterwegs trotzdem am Smartphone sehen?</summary>
             <div class="faq-answer">
-              Ja – auch komplett ohne Hersteller-Cloud. Über einen verschlüsselten VPN-Tunnel direkt zu Ihrem Router (z.&nbsp;B. die integrierte WireGuard-Funktion einer FRITZ!Box) verbinden Sie Ihr Smartphone sicher mit Ihrem Heimnetz. Damit sind Home Assistant, evcc und die lokalen Oberflächen Ihrer Anlage von unterwegs genauso abrufbar wie zu Hause, während Wechselrichter und Speicher selbst weiterhin keinen direkten Zugang zum Internet haben.
+              Ja – ganz bequem über einen verschlüsselten VPN-Zugang direkt zu Ihrem Router (z.&nbsp;B. WireGuard auf einer FRITZ!Box). Damit haben Sie Home Assistant, evcc und Ihre Anlagendaten unterwegs genauso im Blick wie zu Hause, ganz ohne Hersteller-Cloud.
             </div>
           </details>
 
           <details class="faq-item">
-            <summary class="faq-question">Was passiert, wenn die Steuerung mal ausfällt?</summary>
+            <summary class="faq-question">Was passiert, wenn die Steuerung mal neu startet oder ausfällt?</summary>
             <div class="faq-answer">
-              Ich richte nur Optimierung und Monitoring ein. Die Grundfunktionen Ihrer Geräte und Anlagen bleiben davon unberührt und laufen im Zweifel ganz normal weiter.
+              Ihre Geräte laufen ganz normal weiter. Das Energiemanagement optimiert und visualisiert im Hintergrund – die Grundfunktionen von PV-Anlage, Speicher oder Wallbox bleiben jederzeit zuverlässig erhalten.
             </div>
           </details>
 
           <details class="faq-item">
-            <summary class="faq-question">Schließen Sie auch Wallboxen, Zähler oder Steckdosen an?</summary>
+            <summary class="faq-question">Wie läuft es, wenn Arbeiten am Zählerschrank oder Elektro-Anschlüsse nötig sind?</summary>
             <div class="faq-answer">
-              Nein. Alles an 230/400&nbsp;V macht ein eingetragener Elektrofachbetrieb. Ich übernehme die Planung davor und die digitale Einbindung danach.
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">Gibt es Wartungsverträge oder laufende Abos?</summary>
-            <div class="faq-answer">
-              Nein. Sie zahlen einmalig für die Planung oder Einrichtung. Wenn später etwas angepasst werden soll, helfe ich auf Wunsch nach Aufwand weiter.
+              Falls Arbeiten am Zählerschrank nötig sind, stimmen wir die Vorbereitung einfach kurz mit Ihrem Elektriker ab. Ich übernehme die Planung vorab und kümmere mich danach um die komplette digitale Einbindung.
             </div>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- 8. Kontakt -->
-    <section id="kontakt" class="section section--alt" aria-labelledby="kontakt-heading">
+    <!-- 9. Kontakt -->
+    <section id="kontakt" class="section" aria-labelledby="kontakt-heading">
       <div class="container">
         <div class="section-head">
           <h2 id="kontakt-heading" class="section-title">Kontakt</h2>
@@ -471,8 +653,10 @@
       <p class="footer-copy">
         &copy; 2027 Andreas Weber – Energiemanagement &amp; Automatisierungstechnik | Trier
       </p>
-      <nav aria-label="Rechtliche Hinweise">
+      <nav aria-label="Footer-Navigation">
         <ul class="footer-links">
+          <li><a class="footer-link" href="anwendungen.html">Anwendungen</a></li>
+          <li><a class="footer-link" href="technik.html">Technik &amp; Systeme</a></li>
           <li><a class="footer-link" href="impressum.html">Impressum</a></li>
           <li><a class="footer-link" href="datenschutz.html">Datenschutzerklärung</a></li>
         </ul>
