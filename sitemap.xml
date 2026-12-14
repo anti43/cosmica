@@ -5,11 +5,23 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.weber-energiemanagement.de/anwendungen.html</loc>
-    <priority>0.8</priority>
+    <loc>https://www.weber-energiemanagement.de/gewerbe-monitoring.html</loc>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.weber-energiemanagement.de/technik.html</loc>
-    <priority>0.8</priority>
+    <loc>https://www.weber-energiemanagement.de/energiemanagement.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.weber-energiemanagement.de/balkon-pv.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.weber-energiemanagement.de/pv-check.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.weber-energiemanagement.de/anwendungen.html</loc>
+    <priority>0.85</priority>
   </url>
 </urlset>

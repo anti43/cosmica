@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lokales Energiemanagement &amp; PV-Überschussladen | Andreas Weber</title>
+  <meta name="description" content="Lokales Energiemanagement mit evcc und Home Assistant: PV-Überschussladen für die Wallbox, Speichersteuerung, dynamische Stromtarife &amp; sicherer VPN-Zugriff ohne Cloud.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.weber-energiemanagement.de/energiemanagement.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://www.weber-energiemanagement.de/energiemanagement.html">
+  <meta property="og:title" content="Lokales Energiemanagement &amp; PV-Überschussladen | Andreas Weber">
+  <meta property="og:description" content="Wechselrichter, Speicher, Wallbox und dynamischer Stromtarif lokal gesteuert – mit evcc, Home Assistant und WireGuard-VPN.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#hauptinhalt">Zum Inhalt springen</a>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Andreas Weber – Energiemanagement &amp; Automatisierung, Startseite">
+        <span class="brand-name">Andreas Weber</span>
+        <span class="brand-sep" aria-hidden="true">|</span>
+        <span class="brand-sub">Energiemanagement &amp; Automatisierung</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#leistungen" aria-current="page">Leistungen</a></li>
+          <li><a class="nav-link" href="anwendungen.html">Anwendungen &amp; Technik</a></li>
+          <li><a class="nav-link" href="index.html#ueber-mich">Über mich</a></li>
+          <li><a class="nav-link" href="index.html#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="index.html?thema=Lokales%20EMS%20%26%20PV-%C3%9Cberschussladen#kontakt">Anfrage senden</a>
+      </nav>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-mobile"
+        aria-label="Menü öffnen"
+      >Menü</button>
+    </div>
+
+    <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile Navigation">
+      <ul class="nav-mobile-list">
+        <li><a class="nav-mobile-link" href="index.html#leistungen" aria-current="page">Leistungen</a></li>
+        <li><a class="nav-mobile-link" href="anwendungen.html">Anwendungen &amp; Technik</a></li>
+        <li><a class="nav-mobile-link" href="index.html#ueber-mich">Über mich</a></li>
+        <li><a class="nav-mobile-link" href="index.html#faq">FAQ</a></li>
+      </ul>
+      <a class="btn btn--primary" href="index.html?thema=Lokales%20EMS%20%26%20PV-%C3%9Cberschussladen#kontakt">Anfrage senden</a>
+    </nav>
+  </header>
+
+  <main id="hauptinhalt">
+    <!-- Hero -->
+    <section class="page-hero" aria-labelledby="ems-hero-heading">
+      <div class="container">
+        <a class="breadcrumb-link" href="index.html#leistungen">&larr; Alle Leistungen</a>
+
+        <div class="page-hero-grid">
+          <div class="page-hero-content">
+            <span class="page-eyebrow">Leistung 02 · Heimnetz &amp; E-Auto</span>
+            <h1 id="ems-hero-heading" class="page-title">Lokales Energiemanagement &amp; PV-Überschussladen</h1>
+            <p class="page-subtitle">
+              Wechselrichter, Speicher, Wallbox und dynamischer Stromtarif arbeiten direkt in Ihrem eigenen Heimnetz Hand in Hand – ohne Hersteller-Clouds, ohne laufende Abos und jederzeit per VPN am Smartphone im Blick.
+            </p>
+            <div class="page-hero-actions">
+              <a class="btn btn--primary" href="index.html?thema=Lokales%20EMS%20%26%20PV-%C3%9Cberschussladen#kontakt">EMS-Einrichtung anfragen</a>
+              <span class="service-price-pill">ab 490 € (Endpreis)</span>
+            </div>
+          </div>
+
+          <aside class="hero-highlights" aria-label="Vorteile im Überblick">
+            <p class="hero-highlights-title">Das übernehme ich für Sie</p>
+            <ul class="hero-highlight-list">
+              <li>
+                <svg class="hero-highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Saubere Einrichtung von evcc &amp; Home Assistant auf Ihrer Hardware</span>
+              </li>
+              <li>
+                <svg class="hero-highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Automatisches PV-Überschussladen inkl. 1-/3-Phasen-Umschaltung</span>
+              </li>
+              <li>
+                <svg class="hero-highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Nutzung günstiger Börsenstromstunden für E-Auto &amp; Speicher im Winter</span>
+              </li>
+              <li>
+                <svg class="hero-highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Zero-Cloud-Setup mit Router-Abschottung &amp; sicherem WireGuard-VPN</span>
+              </li>
+            </ul>
+            <p class="hero-highlight-note">
+              Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung).
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grafik 1: Interaktiver Energiefluss -->
+    <section class="section" aria-labelledby="ems-g1-heading">
+      <div class="container">
+        <div class="visual-card" data-tab-group="ems-flow">
+          <div class="visual-card-head">
+            <div>
+              <h2 id="ems-g1-heading" class="visual-card-title">1. So steuert Ihr lokales EMS jeden Energiefluss</h2>
+              <p class="visual-card-sub">Wählen Sie ein Szenario, um zu sehen, wie PV, Speicher, Wallbox und Stromtarif zusammenspielen.</p>
+            </div>
+            <div class="tab-bar" role="tablist" aria-label="Energiefluss Szenarien">
+              <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-btn="mittag">Sonniger Mittag</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-btn="abend">Abendbetrieb</button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-btn="nacht">Günstiger Nachttarif</button>
+            </div>
+          </div>
+
+          <div class="visual-stage visual-stage--tint">
+            <!-- Szenario 1: Sonniger Mittag -->
+            <div class="tab-panel" role="tabpanel" data-tab-panel="mittag">
+              <svg class="visual-svg" viewBox="0 0 760 250" role="img" aria-label="Energiefluss am sonnigen Mittag: 6,8 kW PV versorgt Haus mit 0,6 kW, lädt Speicher mit 1,4 kW und Wallbox mit 4,8 kW ohne Netzbezug">
+                <!-- PV Box (Top Left) -->
+                <rect x="24" y="20" width="184" height="82" rx="6" fill="#ffffff" stroke="#f59e0b" stroke-width="1.8"></rect>
+                <text x="40" y="45" fill="#696d65" font-size="10.5" font-family="ui-monospace, monospace">PV-ANLAGE</text>
+                <text x="40" y="72" fill="#c97a00" font-size="20" font-weight="700" font-family="ui-monospace, monospace">6,8 kW</text>
+                <text x="40" y="90" fill="#434640" font-size="10">Volle Mittagssonne</text>
+
+                <!-- Netz Box (Bottom Left) -->
+                <rect x="24" y="148" width="184" height="82" rx="6" fill="#ffffff" stroke="#d6d4cc" stroke-width="1.5"></rect>
+                <text x="40" y="173" fill="#696d65" font-size="10.5" font-family="ui-monospace, monospace">STROMNETZ</text>
+                <text x="40" y="200" fill="#16493f" font-size="20" font-weight="700" font-family="ui-monospace, monospace">0,0 kW</text>
+                <text x="40" y="218" fill="#434640" font-size="10">Kein teurer Netzbezug</text>
+
+                <!-- Flow Lines Left -> Center -->
+                <path d="M208,61 L262,61 L262,115 L292,115" fill="none" stroke="#c97a00" stroke-width="3"></path>
+                <polygon points="286,109 296,115 286,121" fill="#c97a00"></polygon>
+                <path d="M208,189 L262,189 L262,135 L292,135" fill="none" stroke="#b5b8b0" stroke-width="2" stroke-dasharray="4 4"></path>
+
+                <!-- Center Hub -->
+                <rect x="296" y="70" width="168" height="110" rx="8" fill="#16493f"></rect>
+                <text x="316" y="98" fill="#b7d7ce" font-size="10" font-family="ui-monospace, monospace">LOKALE STEUERZENTRALE</text>
+                <text x="316" y="124" fill="#ffffff" font-size="15.5" font-weight="700">evcc +</text>
+                <text x="316" y="144" fill="#ffffff" font-size="15.5" font-weight="700">Home Assistant</text>
+                <text x="316" y="166" fill="#b7d7ce" font-size="10" font-family="ui-monospace, monospace">Autarkie: 100 %</text>
+
+                <!-- Flow Lines Center -> Right -->
+                <path d="M464,95 L512,95 L512,46 L552,46" fill="none" stroke="#434640" stroke-width="2.2"></path>
+                <polygon points="546,41 555,46 546,51" fill="#434640"></polygon>
+
+                <line x1="464" y1="125" x2="552" y2="125" stroke="#16493f" stroke-width="2.5"></line>
+                <polygon points="546,120 555,125 546,130" fill="#16493f"></polygon>
+
+                <path d="M464,155 L512,155 L512,204 L552,204" fill="none" stroke="#0277bd" stroke-width="3"></path>
+                <polygon points="546,199 555,204 546,209" fill="#0277bd"></polygon>
+
+                <!-- House (Top Right) -->
+                <rect x="556" y="14" width="180" height="64" rx="6" fill="#ffffff" stroke="#d6d4cc"></rect>
+                <text x="572" y="36" fill="#696d65" font-size="10" font-family="ui-monospace, monospace">HAUSVERBRAUCH</text>
+                <text x="572" y="60" fill="#171816" font-size="17" font-weight="700" font-family="ui-monospace, monospace">0,6 kW</text>
+
+                <!-- Battery (Middle Right) -->
+                <rect x="556" y="93" width="180" height="64" rx="6" fill="#ffffff" stroke="#16493f" stroke-width="1.6"></rect>
+                <text x="572" y="115" fill="#696d65" font-size="10" font-family="ui-monospace, monospace">HAUSSPEICHER (82 %)</text>
+                <text x="572" y="139" fill="#16493f" font-size="17" font-weight="700" font-family="ui-monospace, monospace">+1,4 kW lädt</text>
+
+                <!-- Wallbox (Bottom Right) -->
+                <rect x="556" y="172" width="180" height="64" rx="6" fill="#ffffff" stroke="#0277bd" stroke-width="1.8"></rect>
+                <text x="572" y="194" fill="#696d65" font-size="10" font-family="ui-monospace, monospace">WALLBOX (E-AUTO)</text>
+                <text x="572" y="218" fill="#0277bd" font-size="17" font-weight="700" font-family="ui-monospace, monospace">4,8 kW Solar</text>
+              </svg>
+            </div>
+
+            <!-- Szenario 2: Abendbetrieb -->
+            <div class="tab-panel" role="tabpanel" data-tab-panel="abend" hidden>
+              <svg class="visual-svg" viewBox="0 0 760 250" role="img" aria-label="Energiefluss am Abend: Speicher entlädt 1,1 kW für das Haus, Netzbezug bleibt 0,0 kW und Wallbox pausiert">
+                <rect x="24" y="20" width="184" height="82" rx="6" fill="#ffffff" stroke="#d6d4cc"></rect>
+                <text x="40" y="45" fill="#696d65" font-size="10.5" font-family="ui-monospace, monospace">PV-ANLAGE</text>
+                <text x="40" y="72" fill="#696d65" font-size="20" font-weight="700" font-family="ui-monospace, monospace">0,0 kW</text>
+                <text x="40" y="90" fill="#696d65" font-size="10">Sonnenuntergang</text>
+
+                <rect x="24" y="148" width="184" height="82" rx="6" fill="#ffffff" stroke="#d6d4cc"></rect>
+                <text x="40" y="173" fill="#696d65" font-size="10.5" font-family="ui-monospace, monospace">STROMNETZ</text>
+                <text x="40" y="200" fill="#16493f" font-size="20" font-weight="700" font-family="ui-monospace, monospace">0,0 kW</text>
+                <text x="40" y="218" fill="#434640" font-size="10">Voll durch Speicher gedeckt</text>
+
+                <path d="M208,61 L262,61 L262,115 L292,115" fill="none" stroke="#c8c6be" stroke-width="2" stroke-dasharray="4 4"></path>
+                <path d="M208,189 L262,189 L262,135 L292,135" fill="none" stroke="#c8c6be" stroke-width="2" stroke-dasharray="4 4"></path>
+
+                <rect x="296" y="70" width="168" height="110" rx="8" fill="#16493f"></rect>
+                <text x="316" y="98" fill="#b7d7ce" font-size="10" font-family="ui-monospace, monospace">LOKALE STEUERZENTRALE</text>
+                <text x="316" y="124" fill="#ffffff" font-size="15.5" font-weight="700">evcc +</text>
+                <text x="316" y="144" fill="#ffffff" font-size="15.5" font-weight="700">Home Assistant</text>
+                <text x="316" y="166" fill="#b7d7ce" font-size="10" font-family="ui-monospace, monospace">Speicher-Priorität</text>
+
+                <path d="M464,95 L512,95 L512,46 L552,46" fill="none" stroke="#16493f" stroke-width="2.6"></path>
+                <polygon points="546,41 555,46 546,51" fill="#16493f"></polygon>
+
+                <line x1="464" y1="125" x2="556" y2="125" stroke="#16493f" stroke-width="2.6"></line>
+                <polygon points="472,120 464,125 472,130" fill="#16493f"></polygon>
+
+                <path d="M464,155 L512,155 L512,204 L552,204" fill="none" stroke="#c8c6be" stroke-width="2" stroke-dasharray="4 4"></path>
+
+                <rect x="556" y="14" width="180" height="64" rx="6" fill="#ffffff" stroke="#16493f" stroke-width="1.6"></rect>
+                <text x="572" y="36" fill="#696d65" font-size="10" font-family="ui-monospace, monospace">HAUSVERBRAUCH</text>
+                <text x="572" y="60" fill="#171816" font-size="17" font-weight="700" font-family="ui-monospace, monospace">1,1 kW</text>
+
+                <rect x="556" y="93" width="180" height="64" rx="6" fill="#ffffff" stroke="#16493f" stroke-width="1.6"></rect>
+                <text x="570" y="115" fill="#696d65" font-size="10" font-family="ui-monospace, monospace">HAUSSPEICHER (71 %)</text>
+                <text x="570" y="139" fill="#16493f" font-size="14.5" font-weight="700" font-family="ui-monospace, monospace">-1,1 kW versorgt</text>
+
+                <rect x="556" y="172" width="180" height="64" rx="6" fill="#ffffff" stroke="#d6d4cc"></rect>
+                <text x="572" y="194" fill="#696d65" font-size="10" font-family="ui-monospace, monospace">WALLBOX (PV-MODUS)</text>
+                <text x="572" y="218" fill="#696d65" font-size="15" font-weight="700" font-family="ui-monospace, monospace">Pausiert (0 W)</text>
+              </svg>
+            </div>
+
+            <!-- Szenario 3: Günstiger Nachttarif -->
+            <div class="tab-panel" role="tabpanel" data-tab-panel="nacht" hidden>
+              <svg class="visual-svg" viewBox="0 0 760 250" role="img" aria-label="Energiefluss im günstigen Nachttarif: evcc lädt Auto automatisch bei 19 Cent je kWh, Hausspeicher bleibt geschont">
+                <rect x="24" y="20" width="184" height="82" rx="6" fill="#ffffff" stroke="#d6d4cc"></rect>
+                <text x="40" y="45" fill="#696d65" font-size="10.5" font-family="ui-monospace, monospace">PV-ANLAGE</text>
+                <text x="40" y="72" fill="#696d65" font-size="20" font-weight="700" font-family="ui-monospace, monospace">0,0 kW</text>
+                <text x="40" y="90" fill="#696d65" font-size="10">Nacht · 02:30 Uhr</text>
+
+                <rect x="24" y="148" width="184" height="82" rx="6" fill="#ffffff" stroke="#16493f" stroke-width="1.8"></rect>
+                <text x="40" y="173" fill="#696d65" font-size="10.5" font-family="ui-monospace, monospace">BÖRSENSTROMTARIF</text>
+                <text x="40" y="200" fill="#16493f" font-size="20" font-weight="700" font-family="ui-monospace, monospace">19 ct/kWh</text>
+                <text x="40" y="218" fill="#16493f" font-size="10">Preistief automatisch erkannt</text>
+
+                <path d="M208,61 L262,61 L262,115 L292,115" fill="none" stroke="#c8c6be" stroke-width="2" stroke-dasharray="4 4"></path>
+                <path d="M208,189 L262,189 L262,135 L292,135" fill="none" stroke="#16493f" stroke-width="3"></path>
+                <polygon points="286,129 296,135 286,141" fill="#16493f"></polygon>
+
+                <rect x="296" y="70" width="168" height="110" rx="8" fill="#16493f"></rect>
+                <text x="316" y="98" fill="#b7d7ce" font-size="10" font-family="ui-monospace, monospace">TARIF-PLANER</text>
+                <text x="316" y="124" fill="#ffffff" font-size="15.5" font-weight="700">evcc +</text>
+                <text x="316" y="144" fill="#ffffff" font-size="15.5" font-weight="700">Home Assistant</text>
+                <text x="316" y="166" fill="#b7d7ce" font-size="10" font-family="ui-monospace, monospace">Ziel 80 % um 07:00</text>
+
+                <path d="M464,95 L512,95 L512,46 L552,46" fill="none" stroke="#434640" stroke-width="2"></path>
+                <polygon points="546,41 555,46 546,51" fill="#434640"></polygon>
+
+                <line x1="464" y1="125" x2="552" y2="125" stroke="#c8c6be" stroke-width="2" stroke-dasharray="4 4"></line>
+
+                <path d="M464,155 L512,155 L512,204 L552,204" fill="none" stroke="#0277bd" stroke-width="3"></path>
+                <polygon points="546,199 555,204 546,209" fill="#0277bd"></polygon>
+
+                <rect x="556" y="14" width="180" height="64" rx="6" fill="#ffffff" stroke="#d6d4cc"></rect>
+                <text x="572" y="36" fill="#696d65" font-size="10" font-family="ui-monospace, monospace">HAUSVERBRAUCH</text>
+                <text x="572" y="60" fill="#171816" font-size="17" font-weight="700" font-family="ui-monospace, monospace">0,3 kW</text>
+
+                <rect x="556" y="93" width="180" height="64" rx="6" fill="#ffffff" stroke="#d6d4cc"></rect>
+                <text x="572" y="115" fill="#696d65" font-size="10" font-family="ui-monospace, monospace">HAUSSPEICHER (40 %)</text>
+                <text x="572" y="139" fill="#696d65" font-size="15" font-weight="700" font-family="ui-monospace, monospace">Geschont (Standby)</text>
+
+                <rect x="556" y="172" width="180" height="64" rx="6" fill="#ffffff" stroke="#0277bd" stroke-width="1.8"></rect>
+                <text x="572" y="194" fill="#696d65" font-size="10" font-family="ui-monospace, monospace">WALLBOX (PREIS-LIMIT)</text>
+                <text x="572" y="218" fill="#0277bd" font-size="17" font-weight="700" font-family="ui-monospace, monospace">11,0 kW lädt</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="visual-caption">
+            <strong>Intelligente Logik statt Bauchgefühl:</strong> Ihr Auto lädt im Sommer mit Sonnenstrom, am Abend schützt der Speicher vor Netzbezug, und im Winter nutzt evcc automatisch die günstigsten Stunden des dynamischen Tarifs – ohne den Hausspeicher leerzusaugen.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grafik 2 & 3: evcc Ladekurve + Dynamischer Stromtarif -->
+    <section class="section section--alt" aria-label="Wallbox-Steuerung und Stromtarif">
+      <div class="container">
+        <div class="visual-grid-2">
+          <!-- Grafik 2: evcc PV-Überschussladen -->
+          <article class="visual-card">
+            <div class="visual-card-head">
+              <div>
+                <h2 class="visual-card-title">2. evcc Wallbox-Ladekurve im Tagesverlauf</h2>
+                <p class="visual-card-sub">Stufenlose Regelung inklusive automatischer 1-/3-Phasen-Umschaltung.</p>
+              </div>
+            </div>
+            <div class="visual-stage">
+              <svg class="visual-svg" viewBox="0 0 460 190" role="img" aria-label="evcc Ladekurve passt Wallbox-Leistung exakt dem verfügbaren Solar-Überschuss an">
+                <defs>
+                  <linearGradient id="evcc-pv-fill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"></stop>
+                    <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.02"></stop>
+                  </linearGradient>
+                  <linearGradient id="evcc-car-fill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0277bd" stop-opacity="0.28"></stop>
+                    <stop offset="100%" stop-color="#0277bd" stop-opacity="0.06"></stop>
+                  </linearGradient>
+                </defs>
+                <!-- Grid -->
+                <line x1="44" y1="22" x2="438" y2="22" stroke="#e4e7e2"></line>
+                <line x1="44" y1="58" x2="438" y2="58" stroke="#e4e7e2"></line>
+                <line x1="44" y1="94" x2="438" y2="94" stroke="#e4e7e2"></line>
+                <line x1="44" y1="130" x2="438" y2="130" stroke="#e4e7e2"></line>
+                <line x1="44" y1="164" x2="438" y2="164" stroke="#c8c6be"></line>
+
+                <text x="6" y="26" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">8 kW</text>
+                <text x="6" y="62" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">6 kW</text>
+                <text x="6" y="98" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">4 kW</text>
+                <text x="6" y="134" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">2 kW</text>
+                <text x="16" y="167" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">0</text>
+
+                <!-- PV Surplus Curve -->
+                <path d="M44,164 C84,154 112,114 146,84 C188,46 226,28 264,36 C306,46 348,96 438,160 L438,164 Z" fill="url(#evcc-pv-fill)"></path>
+                <path d="M44,164 C84,154 112,114 146,84 C188,46 226,28 264,36 C306,46 348,96 438,160" fill="none" stroke="#c97a00" stroke-width="2"></path>
+
+                <!-- Stepped EV Charging Curve -->
+                <path d="M108,164 L108,136 L142,136 L142,110 L176,110 L176,72 L210,72 L210,48 L292,48 L292,76 L326,76 L326,116 L360,116 L360,138 L384,138 L384,164 Z" fill="url(#evcc-car-fill)"></path>
+                <polyline points="108,164 108,136 142,136 142,110 176,110 176,72 210,72 210,48 292,48 292,76 326,76 326,116 360,116 360,138 384,138 384,164" fill="none" stroke="#0277bd" stroke-width="2.2"></polyline>
+
+                <!-- 1p/3p Marker -->
+                <line x1="176" y1="30" x2="176" y2="164" stroke="#16493f" stroke-width="1.2" stroke-dasharray="3 3"></line>
+                <text x="122" y="20" fill="#16493f" font-size="9" font-weight="600" font-family="ui-monospace, monospace">1p → 3p Umschaltung</text>
+
+                <!-- Legend -->
+                <text x="304" y="20" fill="#c97a00" font-size="9" font-family="ui-monospace, monospace">― PV-Überschuss</text>
+                <text x="304" y="34" fill="#0277bd" font-size="9" font-family="ui-monospace, monospace">― Wallbox-Ladung</text>
+
+                <text x="44" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">08:00</text>
+                <text x="142" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">11:00</text>
+                <text x="238" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">14:00</text>
+                <text x="334" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">17:00</text>
+                <text x="412" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">20:00</text>
+              </svg>
+
+              <div class="evcc-modes" aria-label="evcc Lademodi">
+                <span class="evcc-mode">Aus</span>
+                <span class="evcc-mode evcc-mode--active">PV</span>
+                <span class="evcc-mode">Min + PV</span>
+                <span class="evcc-mode">Schnell</span>
+              </div>
+            </div>
+            <div class="visual-caption">
+              <strong>Volle Solar-Nutzung ab 1,4 kW:</strong> Schon bei leichter Bewölkung lädt evcc 1-phasig und schaltet bei mehr Sonne automatisch auf 3 Phasen hoch.
+            </div>
+          </article>
+
+          <!-- Grafik 3: Dynamischer Stromtarif -->
+          <article class="visual-card">
+            <div class="visual-card-head">
+              <div>
+                <h2 class="visual-card-title">3. Dynamischer Stromtarif (24h-Preisprofil)</h2>
+                <p class="visual-card-sub">Im Winter automatisch in den günstigsten Stunden laden.</p>
+              </div>
+            </div>
+            <div class="visual-stage">
+              <svg class="visual-svg" viewBox="0 0 460 190" role="img" aria-label="24-Stunden Strompreiskurve mit grünen Niedrigpreis-Ladefenstern nachts und mittags">
+                <!-- Grid -->
+                <line x1="44" y1="26" x2="438" y2="26" stroke="#e4e7e2"></line>
+                <line x1="44" y1="72" x2="438" y2="72" stroke="#e4e7e2"></line>
+                <line x1="44" y1="118" x2="438" y2="118" stroke="#e4e7e2"></line>
+                <line x1="44" y1="164" x2="438" y2="164" stroke="#c8c6be"></line>
+
+                <!-- Threshold -->
+                <line x1="44" y1="104" x2="438" y2="104" stroke="#16493f" stroke-width="1.2" stroke-dasharray="4 3"></line>
+                <text x="278" y="18" fill="#16493f" font-size="9" font-weight="600" font-family="ui-monospace, monospace">Ladelimit: unter 22 ct/kWh</text>
+
+                <text x="6" y="30" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">38 ct</text>
+                <text x="6" y="76" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">28 ct</text>
+                <text x="6" y="122" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">20 ct</text>
+                <text x="6" y="167" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">12 ct</text>
+
+                <!-- 16 Bars representing 24h -->
+                <rect x="48" y="102" width="19" height="62" rx="2" fill="#9ba098"></rect>
+                <rect x="72" y="114" width="19" height="50" rx="2" fill="#16493f"></rect>
+                <rect x="96" y="124" width="19" height="40" rx="2" fill="#16493f"></rect>
+                <rect x="120" y="126" width="19" height="38" rx="2" fill="#16493f"></rect>
+                <rect x="144" y="116" width="19" height="48" rx="2" fill="#16493f"></rect>
+                <rect x="168" y="80" width="19" height="84" rx="2" fill="#d97706"></rect>
+                <rect x="192" y="54" width="19" height="110" rx="2" fill="#d97706"></rect>
+                <rect x="216" y="78" width="19" height="86" rx="2" fill="#9ba098"></rect>
+                <rect x="240" y="108" width="19" height="56" rx="2" fill="#16493f"></rect>
+                <rect x="264" y="122" width="19" height="42" rx="2" fill="#16493f"></rect>
+                <rect x="288" y="112" width="19" height="52" rx="2" fill="#16493f"></rect>
+                <rect x="312" y="88" width="19" height="76" rx="2" fill="#9ba098"></rect>
+                <rect x="336" y="42" width="19" height="122" rx="2" fill="#d97706"></rect>
+                <rect x="360" y="48" width="19" height="116" rx="2" fill="#d97706"></rect>
+                <rect x="384" y="82" width="19" height="82" rx="2" fill="#9ba098"></rect>
+                <rect x="408" y="104" width="19" height="60" rx="2" fill="#9ba098"></rect>
+
+                <text x="98" y="145" fill="#ffffff" font-size="9" font-weight="700" font-family="ui-monospace, monospace">Laden</text>
+                <text x="255" y="145" fill="#ffffff" font-size="9" font-weight="700" font-family="ui-monospace, monospace">Laden</text>
+                <text x="330" y="36" fill="#c97a00" font-size="8.5" font-weight="700" font-family="ui-monospace, monospace">Abend-Spitze</text>
+
+                <text x="48" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">00h</text>
+                <text x="144" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">06h</text>
+                <text x="240" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">12h</text>
+                <text x="336" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">18h</text>
+                <text x="408" y="182" fill="#696d65" font-size="9.5" font-family="ui-monospace, monospace">24h</text>
+              </svg>
+            </div>
+            <div class="visual-caption">
+              <strong>Automatisch günstig tanken:</strong> Sie wählen einfach die gewünschte Abfahrtszeit (z.&nbsp;B. 07:00 Uhr, 80 %) – die Steuerung wählt nachts selbstständig die billigsten Börsenstunden aus.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grafik 4: Zero-Cloud & WireGuard-VPN -->
+    <section class="section" aria-labelledby="ems-g4-heading">
+      <div class="container">
+        <div class="visual-card">
+          <div class="visual-card-head">
+            <div>
+              <h2 id="ems-g4-heading" class="visual-card-title">4. Zero-Cloud-Netzwerk &amp; sicherer Fernzugriff per VPN</h2>
+              <p class="visual-card-sub">Ihre Geräte bleiben lokal im Heimnetz – per Router-VPN sehen Sie unterwegs trotzdem alle Werte.</p>
+            </div>
+          </div>
+
+          <div class="visual-stage visual-stage--tint">
+            <svg class="visual-svg" viewBox="0 0 760 220" role="img" aria-label="Netzwerk-Schema: Wechselrichter, Speicher und Wallbox kommunizieren per Modbus lokal mit Home Assistant und evcc; der Router blockiert fremde Clouds und verbindet per WireGuard-VPN verschlüsselt mit dem Smartphone">
+              <!-- Heimnetz Zone -->
+              <rect x="14" y="16" width="490" height="188" rx="8" fill="#ffffff" stroke="#16493f" stroke-width="1.6"></rect>
+              <text x="28" y="38" fill="#16493f" font-size="10.5" font-weight="700" font-family="ui-monospace, monospace">IHR HEIMNETZ (LOKAL &amp; ABGESCHOTTET)</text>
+
+              <!-- Local Devices -->
+              <rect x="30" y="54" width="150" height="40" rx="4" fill="#f7f8f6" stroke="#d6d4cc"></rect>
+              <text x="42" y="79" fill="#171816" font-size="11.5" font-weight="600">Wechselrichter</text>
+
+              <rect x="30" y="104" width="150" height="40" rx="4" fill="#f7f8f6" stroke="#d6d4cc"></rect>
+              <text x="42" y="129" fill="#171816" font-size="11.5" font-weight="600">Batteriespeicher</text>
+
+              <rect x="30" y="154" width="150" height="40" rx="4" fill="#f7f8f6" stroke="#d6d4cc"></rect>
+              <text x="42" y="179" fill="#171816" font-size="11.5" font-weight="600">Wallbox &amp; Zähler</text>
+
+              <!-- Modbus/LAN arrows -->
+              <path d="M180,74 L218,74 L218,124 L244,124" fill="none" stroke="#16493f" stroke-width="1.8"></path>
+              <line x1="180" y1="124" x2="244" y2="124" stroke="#16493f" stroke-width="1.8"></line>
+              <path d="M180,174 L218,174 L218,124 L244,124" fill="none" stroke="#16493f" stroke-width="1.8"></path>
+              <text x="184" y="114" fill="#16493f" font-size="9" font-family="ui-monospace, monospace">Modbus/LAN</text>
+
+              <!-- Home Assistant / Mini-PC -->
+              <rect x="244" y="78" width="128" height="92" rx="6" fill="#16493f"></rect>
+              <text x="256" y="102" fill="#b7d7ce" font-size="9" font-family="ui-monospace, monospace">EIGENE HARDWARE</text>
+              <text x="256" y="124" fill="#ffffff" font-size="12.5" font-weight="700">HA Green /</text>
+              <text x="256" y="142" fill="#ffffff" font-size="12.5" font-weight="700">Mini-PC</text>
+              <text x="256" y="160" fill="#b7d7ce" font-size="9.5">evcc · Dashboards</text>
+
+              <!-- Router -->
+              <line x1="372" y1="124" x2="404" y2="124" stroke="#16493f" stroke-width="2"></line>
+              <rect x="404" y="78" width="86" height="92" rx="6" fill="#f2f1ec" stroke="#171816" stroke-width="1.5"></rect>
+              <text x="415" y="106" fill="#171816" font-size="11.5" font-weight="700">Router</text>
+              <text x="415" y="124" fill="#434640" font-size="9.5">FRITZ!Box</text>
+              <text x="415" y="142" fill="#16493f" font-size="9" font-family="ui-monospace, monospace">WireGuard</text>
+              <text x="415" y="156" fill="#16493f" font-size="9" font-family="ui-monospace, monospace">Regeln aktiv</text>
+
+              <!-- Outside Right: Smartphone VPN vs Blocked Cloud -->
+              <!-- VPN Tunnel (Bottom Right) -->
+              <path d="M490,146 L568,146" fill="none" stroke="#16493f" stroke-width="2.5"></path>
+              <polygon points="562,141 572,146 562,151" fill="#16493f"></polygon>
+              <text x="502" y="138" fill="#16493f" font-size="9" font-weight="600" font-family="ui-monospace, monospace">VPN-Tunnel</text>
+
+              <rect x="572" y="114" width="172" height="76" rx="6" fill="#ffffff" stroke="#16493f" stroke-width="1.6"></rect>
+              <text x="586" y="138" fill="#16493f" font-size="11" font-weight="700">Ihr Smartphone</text>
+              <text x="586" y="156" fill="#434640" font-size="10">Volle Übersicht unterwegs</text>
+              <text x="586" y="174" fill="#16493f" font-size="9.5" font-family="ui-monospace, monospace">Ohne Abo · Verschlüsselt</text>
+
+              <!-- External Cloud (Top Right, blocked) -->
+              <line x1="490" y1="68" x2="554" y2="68" stroke="#c8c6be" stroke-width="1.8" stroke-dasharray="4 4"></line>
+              <circle cx="532" cy="68" r="10" fill="#fef5e7" stroke="#c97a00" stroke-width="1.6"></circle>
+              <line x1="527" y1="63" x2="537" y2="73" stroke="#c97a00" stroke-width="1.8"></line>
+              <line x1="537" y1="63" x2="527" y2="73" stroke="#c97a00" stroke-width="1.8"></line>
+
+              <rect x="572" y="24" width="172" height="76" rx="6" fill="#f7f6f2" stroke="#d6d4cc" stroke-dasharray="4 3"></rect>
+              <text x="586" y="48" fill="#696d65" font-size="10.8" font-weight="600">Fremde Hersteller-Cloud</text>
+              <text x="586" y="67" fill="#696d65" font-size="9.5">Netzwerkseitig abgeschottet</text>
+              <text x="586" y="83" fill="#696d65" font-size="9.5">Kein Datentransfer</text>
+            </svg>
+          </div>
+
+          <div class="visual-caption">
+            <strong>Ihre Daten gehören Ihnen:</strong> Wechselrichter und Speicher bleiben im lokalen Netz und funktionieren völlig unabhängig von externen Cloud-Servern. Mit Ihrem Router-VPN greifen Sie von unterwegs sicher und kostenlos auf alle Dashboards zu.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Callout CTA -->
+    <section class="section section--alt" aria-label="EMS anfragen">
+      <div class="container">
+        <div class="callout-box">
+          <p class="callout-text">
+            Welche Geräte nutzen Sie aktuell (Wechselrichter, Speicher, Wallbox)? Schreiben Sie mir kurz – ich prüfe kostenlos, wie sich alles lokal verbinden lässt.
+          </p>
+          <div class="callout-actions">
+            <a class="btn btn--primary" href="index.html?thema=Lokales%20EMS%20%26%20PV-%C3%9Cberschussladen#kontakt">Unverbindlich anfragen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weitere Leistungen -->
+    <section class="section" aria-labelledby="weitere-ems-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="weitere-ems-heading" class="section-title">Weitere Leistungen ansehen</h2>
+        </div>
+        <div class="related-services-grid">
+          <a class="related-service-card" href="gewerbe-monitoring.html">
+            <span class="related-service-num">01 · Gewerbe &amp; KMU</span>
+            <h3 class="related-service-title">Energie- &amp; Zustandsmonitoring</h3>
+            <p class="related-service-desc">Modbus-Zähler, Kühlraum-Temperaturen, Lastspitzen und Alarmierung in Grafana.</p>
+            <span class="service-cta">Details &amp; Grafiken &rarr;</span>
+          </a>
+          <a class="related-service-card" href="balkon-pv.html">
+            <span class="related-service-num">03 · Balkon &amp; Speicher</span>
+            <h3 class="related-service-title">Balkon-PV bis 2.000 Wp + Speicher</h3>
+            <p class="related-service-desc">Standort-Planung, Speicher-Auslegung, Smart-Meter-Einbindung und fertige Einkaufsliste.</p>
+            <span class="service-cta">Details &amp; Grafiken &rarr;</span>
+          </a>
+          <a class="related-service-card" href="pv-check.html">
+            <span class="related-service-num">04 · Analyse &amp; Check</span>
+            <h3 class="related-service-title">PV-Angebots- &amp; Stromkosten-Check</h3>
+            <p class="related-service-desc">Unabhängige technische Prüfung von PV-Angeboten und Smart-Meter-Lastgängen.</p>
+            <span class="service-cta">Details &amp; Grafiken &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; 2027 Andreas Weber – Energiemanagement &amp; Automatisierungstechnik | Trier
+      </p>
+      <nav aria-label="Footer-Navigation">
+        <ul class="footer-links">
+          <li><a class="footer-link" href="anwendungen.html">Anwendungen &amp; Technik</a></li>
+          <li><a class="footer-link" href="impressum.html">Impressum</a></li>
+          <li><a class="footer-link" href="datenschutz.html">Datenschutzerklärung</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

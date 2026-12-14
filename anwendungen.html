@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anwendungen | Andreas Weber – Energiemanagement &amp; Automatisierungstechnik</title>
-  <meta name="description" content="Praxisbeispiele für Privathaushalte und Betriebe: Balkon-PV mit Speicher, PV-Überschussladen, lokale PV-Dashboards, Temperatur-Monitoring und Energie-Transparenz.">
+  <title>Anwendungen &amp; Technik | Andreas Weber – Energiemanagement &amp; Automatisierungstechnik</title>
+  <meta name="description" content="Praxisbeispiele für Betriebe und Privathaushalte plus bewährte Technik: Kühlraum-Monitoring, Lastspitzen, Balkon-PV mit Speicher, evcc, Home Assistant, Grafana, Revolution Pi &amp; WireGuard.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weber-energiemanagement.de/anwendungen.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:url" content="https://www.weber-energiemanagement.de/anwendungen.html">
-  <meta property="og:title" content="Anwendungen | Andreas Weber – Energiemanagement &amp; Automatisierungstechnik">
-  <meta property="og:description" content="Vom maximal genutzten Balkonkraftwerk bis zur smarten Überwachung im Betrieb – typische Projekte, die sich unkompliziert und bezahlbar umsetzen lassen.">
+  <meta property="og:title" content="Anwendungen &amp; Technik | Andreas Weber – Energiemanagement &amp; Automatisierungstechnik">
+  <meta property="og:description" content="Vom maximal genutzten Balkonkraftwerk bis zur smarten Überwachung im Betrieb – Praxisprojekte und offene, langlebige Technik ohne Cloud-Zwang.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -29,8 +30,7 @@
       <nav class="nav-desktop" aria-label="Hauptnavigation">
         <ul class="nav-list">
           <li><a class="nav-link" href="index.html#leistungen">Leistungen</a></li>
-          <li><a class="nav-link" href="anwendungen.html" aria-current="page">Anwendungen</a></li>
-          <li><a class="nav-link" href="technik.html">Technik &amp; Systeme</a></li>
+          <li><a class="nav-link" href="anwendungen.html" aria-current="page">Anwendungen &amp; Technik</a></li>
           <li><a class="nav-link" href="index.html#ueber-mich">Über mich</a></li>
           <li><a class="nav-link" href="index.html#faq">FAQ</a></li>
         </ul>
@@ -50,8 +50,7 @@
     <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile Navigation">
       <ul class="nav-mobile-list">
         <li><a class="nav-mobile-link" href="index.html#leistungen">Leistungen</a></li>
-        <li><a class="nav-mobile-link" href="anwendungen.html" aria-current="page">Anwendungen</a></li>
-        <li><a class="nav-mobile-link" href="technik.html">Technik &amp; Systeme</a></li>
+        <li><a class="nav-mobile-link" href="anwendungen.html" aria-current="page">Anwendungen &amp; Technik</a></li>
         <li><a class="nav-mobile-link" href="index.html#ueber-mich">Über mich</a></li>
         <li><a class="nav-mobile-link" href="index.html#faq">FAQ</a></li>
       </ul>
@@ -64,90 +63,22 @@
     <section class="page-hero" aria-labelledby="anwendungen-heading">
       <div class="container">
         <div class="page-hero-content">
-          <span class="page-eyebrow">Anwendungsbeispiele</span>
-          <h1 id="anwendungen-heading" class="page-title">Was in der Praxis möglich ist</h1>
+          <span class="page-eyebrow">Praxis &amp; Technik</span>
+          <h1 id="anwendungen-heading" class="page-title">Was in der Praxis möglich ist – mit bewährter Technik</h1>
           <p class="page-subtitle">
-            Vom maximal genutzten Balkonkraftwerk bis zur smarten Überwachung im Betrieb – hier sehen Sie typische Projekte, die sich unkompliziert und bezahlbar umsetzen lassen.
+            Von der smarten Überwachung im Betrieb bis zum maximal genutzten Balkonkraftwerk zu Hause: Hier sehen Sie konkrete Projekte und die offenen, langlebigen Systeme dahinter.
           </p>
+          <div class="page-jump-links" aria-label="Bereiche auf dieser Seite">
+            <a class="jump-pill" href="#gewerbe">Für Gewerbe &amp; KMU &darr;</a>
+            <a class="jump-pill" href="#privat">Für Privathaushalte &darr;</a>
+            <a class="jump-pill" href="#technik">Technik &amp; Systeme &darr;</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Für Privathaushalte -->
-    <section class="section" aria-labelledby="privat-heading">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="privat-heading" class="section-title">Für Privathaushalte</h2>
-          <p class="section-lead">
-            Mehr Eigenverbrauch, weniger Stromkosten und volle Kontrolle über Ihre eigene Energie – einfach zu bedienen und komplett lokal bei Ihnen zu Hause.
-          </p>
-        </div>
-
-        <div class="use-cases-grid">
-          <article class="use-case-card">
-            <span class="card-icon-wrap" aria-hidden="true">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="4"></circle>
-                <line x1="12" y1="2" x2="12" y2="5"></line>
-                <line x1="12" y1="19" x2="12" y2="22"></line>
-                <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"></line>
-                <line x1="16.95" y1="16.95" x2="19.07" y2="19.07"></line>
-                <line x1="2" y1="12" x2="5" y2="12"></line>
-                <line x1="19" y1="12" x2="22" y2="12"></line>
-                <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"></line>
-                <line x1="16.95" y1="7.05" x2="19.07" y2="4.93"></line>
-              </svg>
-            </span>
-            <h3 class="use-case-title">Balkon-PV mit Speicher voll ausreizen</h3>
-            <p class="use-case-desc">
-              Bis zu 2.000&nbsp;Wp Modulleistung und 800&nbsp;VA Einspeisung optimal planen – inkl. Vor-Ort-Termin, Speicher-Auslegung, Smart-Meter-Einbindung und fertiger Einkaufsliste bis zur passenden Halterung.
-            </p>
-          </article>
-
-          <article class="use-case-card">
-            <span class="card-icon-wrap" aria-hidden="true">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-              </svg>
-            </span>
-            <h3 class="use-case-title">Auto laden, wenn die Sonne scheint</h3>
-            <p class="use-case-desc">
-              PV-Überschussladen mit Wallbox, Wechselrichter, Speicher und dynamischem Stromtarif – vollautomatisch und lokal gesteuert.
-            </p>
-          </article>
-
-          <article class="use-case-card">
-            <span class="card-icon-wrap" aria-hidden="true">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                <polyline points="9 12 11 14 15 10"></polyline>
-              </svg>
-            </span>
-            <h3 class="use-case-title">PV-Anlage unabhängig von Hersteller-Clouds</h3>
-            <p class="use-case-desc">
-              Lokales Dashboard statt chinesischer oder fremder Cloud-App, sauber im eigenen Router abgeschottet und per VPN trotzdem jederzeit am Smartphone im Blick.
-            </p>
-          </article>
-
-          <article class="use-case-card">
-            <span class="card-icon-wrap" aria-hidden="true">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="18" y1="20" x2="18" y2="10"></line>
-                <line x1="12" y1="20" x2="12" y2="4"></line>
-                <line x1="6" y1="20" x2="6" y2="14"></line>
-              </svg>
-            </span>
-            <h3 class="use-case-title">Stromfresser finden &amp; Heizung optimieren</h3>
-            <p class="use-case-desc">
-              Digitale Zähler einfach auslesen, Grundlast sichtbar machen und Verbräuche übersichtlich auf einem Dashboard zusammenführen.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Für Gewerbe, Handwerk & KMU -->
-    <section class="section section--alt" aria-labelledby="gewerbe-heading">
+    <!-- 1. Für Gewerbe, Handwerk & KMU -->
+    <section id="gewerbe" class="section" aria-labelledby="gewerbe-heading">
       <div class="container">
         <div class="section-head">
           <h2 id="gewerbe-heading" class="section-title">Für Gewerbe, Handwerk &amp; KMU</h2>
@@ -157,63 +88,355 @@
         </div>
 
         <div class="use-cases-grid use-cases-grid--3">
-          <article class="use-case-card">
-            <span class="card-icon-wrap" aria-hidden="true">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path>
-              </svg>
-            </span>
-            <h3 class="use-case-title">Temperatur- &amp; Klimamonitoring</h3>
-            <p class="use-case-desc">
-              Kühlräume, Lager, Werkstätten oder Gärtanks automatisch überwachen – mit Verlaufsdaten und sofortiger Warnmeldung aufs Handy, auch per Funk über weite Strecken.
-            </p>
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/praxis-kuehlraum.jpg"
+                alt="Gewerblicher Kühlraum mit Edelstahlregalen und Funk-Temperatursensor an der Wand"
+                width="960"
+                height="540"
+              >
+            </div>
+            <div class="use-case-body">
+              <div class="use-case-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path>
+                  </svg>
+                </span>
+                <h3 class="use-case-title">Temperatur- &amp; Klimamonitoring</h3>
+              </div>
+              <p class="use-case-desc">
+                Kühlräume, Lager, Werkstätten oder Gärtanks automatisch überwachen – mit Verlaufsdaten und sofortiger Warnmeldung aufs Handy, auch per Funk über weite Strecken.
+              </p>
+              <a class="use-case-link" href="gewerbe-monitoring.html">Praxis-Grafiken ansehen &rarr;</a>
+            </div>
           </article>
 
-          <article class="use-case-card">
-            <span class="card-icon-wrap" aria-hidden="true">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-              </svg>
-            </span>
-            <h3 class="use-case-title">Energie- &amp; Lastspitzen-Transparenz</h3>
-            <p class="use-case-desc">
-              Stromzähler und Maschinen-Laufzeiten sauber erfassen, damit Sie genau sehen, wo im Betrieb unnötig Geld verloren geht.
-            </p>
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/praxis-betrieb-energie.jpg"
+                alt="Gewerblicher Schaltschrank mit digitalem Stromzähler und Hutschienen-Steuerung"
+                width="960"
+                height="540"
+              >
+            </div>
+            <div class="use-case-body">
+              <div class="use-case-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                  </svg>
+                </span>
+                <h3 class="use-case-title">Energie- &amp; Lastspitzen-Transparenz</h3>
+              </div>
+              <p class="use-case-desc">
+                Stromzähler und Maschinen-Laufzeiten sauber erfassen, damit Sie genau sehen, wo im Betrieb unnötig Geld verloren geht.
+              </p>
+              <a class="use-case-link" href="gewerbe-monitoring.html">Praxis-Grafiken ansehen &rarr;</a>
+            </div>
           </article>
 
-          <article class="use-case-card">
-            <span class="card-icon-wrap" aria-hidden="true">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="4" y1="21" x2="4" y2="14"></line>
-                <line x1="4" y1="10" x2="4" y2="3"></line>
-                <line x1="12" y1="21" x2="12" y2="12"></line>
-                <line x1="12" y1="8" x2="12" y2="3"></line>
-                <line x1="20" y1="21" x2="20" y2="16"></line>
-                <line x1="20" y1="12" x2="20" y2="3"></line>
-                <line x1="1" y1="14" x2="7" y2="14"></line>
-                <line x1="9" y1="8" x2="15" y2="8"></line>
-                <line x1="17" y1="16" x2="23" y2="16"></line>
-              </svg>
-            </span>
-            <h3 class="use-case-title">Smarte Automatisierung im Betriebsalltag</h3>
-            <p class="use-case-desc">
-              Lüftung, Beleuchtung, Pumpen oder Lastverteilung bedarfsgerecht und zuverlässig auf robuster Industrietechnik steuern.
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/praxis-betrieb-steuerung.jpg"
+                alt="Helle Handwerkswerkstatt mit Werkbänken, LED-Beleuchtung und Lüftungsanlage"
+                width="960"
+                height="540"
+              >
+            </div>
+            <div class="use-case-body">
+              <div class="use-case-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="21" x2="4" y2="14"></line>
+                    <line x1="4" y1="10" x2="4" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12" y2="3"></line>
+                    <line x1="20" y1="21" x2="20" y2="16"></line>
+                    <line x1="20" y1="12" x2="20" y2="3"></line>
+                    <line x1="1" y1="14" x2="7" y2="14"></line>
+                    <line x1="9" y1="8" x2="15" y2="8"></line>
+                    <line x1="17" y1="16" x2="23" y2="16"></line>
+                  </svg>
+                </span>
+                <h3 class="use-case-title">Smarte Automatisierung im Betriebsalltag</h3>
+              </div>
+              <p class="use-case-desc">
+                Lüftung, Beleuchtung, Pumpen oder Lastverteilung bedarfsgerecht und zuverlässig auf robuster Industrietechnik steuern.
+              </p>
+              <a class="use-case-link" href="gewerbe-monitoring.html">Praxis-Grafiken ansehen &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Für Privathaushalte -->
+    <section id="privat" class="section section--alt" aria-labelledby="privat-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="privat-heading" class="section-title">Für Privathaushalte</h2>
+          <p class="section-lead">
+            Mehr Eigenverbrauch, weniger Stromkosten und volle Kontrolle über Ihre eigene Energie – einfach zu bedienen und komplett lokal bei Ihnen zu Hause.
+          </p>
+        </div>
+
+        <div class="use-cases-grid">
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/praxis-balkon-pv.jpg"
+                alt="Sonniger Balkon mit schwarzen Solarmodulen am Geländer und kompaktem Speicher"
+                width="960"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="use-case-body">
+              <div class="use-case-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <line x1="12" y1="2" x2="12" y2="5"></line>
+                    <line x1="12" y1="19" x2="12" y2="22"></line>
+                    <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"></line>
+                    <line x1="16.95" y1="16.95" x2="19.07" y2="19.07"></line>
+                    <line x1="2" y1="12" x2="5" y2="12"></line>
+                    <line x1="19" y1="12" x2="22" y2="12"></line>
+                    <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"></line>
+                    <line x1="16.95" y1="7.05" x2="19.07" y2="4.93"></line>
+                  </svg>
+                </span>
+                <h3 class="use-case-title">Balkon-PV mit Speicher voll ausreizen</h3>
+              </div>
+              <p class="use-case-desc">
+                Bis zu 2.000&nbsp;Wp Modulleistung und 800&nbsp;VA Einspeisung optimal planen – inkl. Vor-Ort-Termin, Speicher-Auslegung, Smart-Meter-Einbindung und fertiger Einkaufsliste bis zur passenden Halterung.
+              </p>
+              <a class="use-case-link" href="balkon-pv.html">Planung &amp; Szenarien ansehen &rarr;</a>
+            </div>
+          </article>
+
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/praxis-wallbox-pv.jpg"
+                alt="Elektroauto lädt unter Carport an Wallbox mit Solaranlage auf dem Hausdach"
+                width="960"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="use-case-body">
+              <div class="use-case-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                </span>
+                <h3 class="use-case-title">Auto laden, wenn die Sonne scheint</h3>
+              </div>
+              <p class="use-case-desc">
+                PV-Überschussladen mit Wallbox, Wechselrichter, Speicher und dynamischem Stromtarif – vollautomatisch und lokal gesteuert.
+              </p>
+              <a class="use-case-link" href="energiemanagement.html">Energiefluss &amp; evcc ansehen &rarr;</a>
+            </div>
+          </article>
+
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/praxis-lokales-dashboard.jpg"
+                alt="Tablet mit lokalem Energie-Dashboard neben kompaktem Mini-PC und Router auf Schreibtisch"
+                width="960"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="use-case-body">
+              <div class="use-case-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <polyline points="9 12 11 14 15 10"></polyline>
+                  </svg>
+                </span>
+                <h3 class="use-case-title">PV-Anlage unabhängig von Hersteller-Clouds</h3>
+              </div>
+              <p class="use-case-desc">
+                Lokales Dashboard statt chinesischer oder fremder Cloud-App, sauber im eigenen Router abgeschottet und per VPN trotzdem jederzeit am Smartphone im Blick.
+              </p>
+              <a class="use-case-link" href="energiemanagement.html">Zero-Cloud-Setup ansehen &rarr;</a>
+            </div>
+          </article>
+
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/praxis-zaehler-monitoring.jpg"
+                alt="Digitaler Stromzähler mit optischem Infrarot-Lesekopf im Zählerschrank"
+                width="960"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="use-case-body">
+              <div class="use-case-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                  </svg>
+                </span>
+                <h3 class="use-case-title">Stromfresser finden &amp; Heizung optimieren</h3>
+              </div>
+              <p class="use-case-desc">
+                Digitale Zähler einfach auslesen, Grundlast sichtbar machen und Verbräuche übersichtlich auf einem Dashboard zusammenführen.
+              </p>
+              <a class="use-case-link" href="pv-check.html">Lastgang-Analyse ansehen &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technik & Systeme -->
+    <section id="technik" class="section" aria-labelledby="technik-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="technik-heading" class="section-title">Bewährte Technik statt Insellösungen</h2>
+          <p class="section-lead">
+            Ich setze auf offene, langlebige Systeme und fertige Marken- und Industriehardware, die einfach funktioniert. Die Übersicht zeigt typische Beispiele – die passende Kombination wählen wir immer gemeinsam nach Ihrem Bedarf.
+          </p>
+        </div>
+
+        <figure class="tech-banner">
+          <img
+            class="tech-banner-img"
+            src="assets/technik-systeme.jpg"
+            alt="Typische Systembausteine: kompakter Mini-PC, Hutschienen-Industriesteuerung, Funk-Sensoren und Tablet mit lokalem Energie-Dashboard"
+            width="1280"
+            height="720"
+            loading="lazy"
+          >
+          <figcaption class="tech-banner-caption">
+            <strong>Alles aus erprobten Standard-Bausteinen:</strong> Lokale Steuerzentrale, Industrie-Module, Funksensoren und offene Dashboards greifen sauber über Standards wie Modbus und MQTT ineinander.
+          </figcaption>
+        </figure>
+
+        <div class="tech-grid">
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <span class="card-icon-wrap" aria-hidden="true">
+                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="7" rx="1"></rect>
+                  <rect x="2" y="14" width="20" height="7" rx="1"></rect>
+                  <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                  <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+                </svg>
+              </span>
+              <span class="tech-num" aria-hidden="true">01</span>
+            </div>
+            <h3 class="tech-title">Lokale Steuerzentralen</h3>
+            <p class="tech-desc">
+              Wartungsarme Komplettsysteme wie z.&nbsp;B. Home Assistant Green, leise Mini-PCs oder robuste Hutschienen-Rechner für Betriebe (z.&nbsp;B. Revolution Pi).
             </p>
+            <ul class="tech-tags" aria-label="Beispiele für lokale Steuerzentralen">
+              <li class="tech-tag">Home Assistant Green</li>
+              <li class="tech-tag">Mini-PC</li>
+              <li class="tech-tag">Revolution Pi</li>
+            </ul>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <span class="card-icon-wrap" aria-hidden="true">
+                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </span>
+              <span class="tech-num" aria-hidden="true">02</span>
+            </div>
+            <h3 class="tech-title">Offene Software &amp; Dashboards</h3>
+            <p class="tech-desc">
+              Bewährte Open-Source-Lösungen wie z.&nbsp;B. Home Assistant, evcc, Node-RED und Grafana – angebunden über offene Standards (Modbus, MQTT, lokale APIs).
+            </p>
+            <ul class="tech-tags" aria-label="Beispiele für offene Software und Standards">
+              <li class="tech-tag">Home Assistant</li>
+              <li class="tech-tag">evcc</li>
+              <li class="tech-tag">Node-RED</li>
+              <li class="tech-tag">Grafana</li>
+              <li class="tech-tag">Modbus / MQTT</li>
+            </ul>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <span class="card-icon-wrap" aria-hidden="true">
+                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                  <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                </svg>
+              </span>
+              <span class="tech-num" aria-hidden="true">03</span>
+            </div>
+            <h3 class="tech-title">Zähler &amp; Sensoren</h3>
+            <p class="tech-desc">
+              Nachrüstbare Infrarot-Leseköpfe für digitale Stromzähler (z.&nbsp;B. EcoTracker), fertige WLAN- oder LoRaWAN-Sensoren für Temperatur und Feuchte (auch für Kühlräume und Hallen) sowie fertige Smart-Home- und Industrie-Module (z.&nbsp;B. Shelly, Siemens LOGO!).
+            </p>
+            <ul class="tech-tags" aria-label="Beispiele für Zähler und Sensoren">
+              <li class="tech-tag">EcoTracker</li>
+              <li class="tech-tag">WLAN / LoRaWAN</li>
+              <li class="tech-tag">Shelly</li>
+              <li class="tech-tag">Siemens LOGO!</li>
+            </ul>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <span class="card-icon-wrap" aria-hidden="true">
+                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="1"></rect>
+                  <path d="M16 7V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v3"></path>
+                  <line x1="12" y1="12" x2="12" y2="16"></line>
+                  <line x1="10" y1="14" x2="14" y2="14"></line>
+                </svg>
+              </span>
+              <span class="tech-num" aria-hidden="true">04</span>
+            </div>
+            <h3 class="tech-title">Ihre vorhandenen Geräte</h3>
+            <p class="tech-desc">
+              Einbindung bestehender Wechselrichter, Speicher, Wallboxen und Router (z.&nbsp;B. FRITZ!Box für den sicheren Fernzugriff per WireGuard).
+            </p>
+            <ul class="tech-tags" aria-label="Beispiele für vorhandene Geräte">
+              <li class="tech-tag">Wechselrichter</li>
+              <li class="tech-tag">Speicher</li>
+              <li class="tech-tag">Wallbox</li>
+              <li class="tech-tag">FRITZ!Box / WireGuard</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
     <!-- Abschluss-Callout -->
-    <section class="section" aria-label="Projektidee anfragen">
+    <section class="section section--alt" aria-label="Projektidee anfragen">
       <div class="container">
         <div class="callout-box">
           <p class="callout-text">
-            Sie haben eine andere Idee rund um Strom, Solar oder Überwachung? Schreiben Sie mir einfach kurz, was Sie vorhaben – wir schauen unverbindlich, wie sich das am schlausten lösen lässt.
+            Alle genannten Anwendungen und Systeme sind Praxisbeispiele – Sie sind an keinen Hersteller gebunden. Sie haben eine Idee rund um Strom, Solar oder Überwachung? Schreiben Sie mir einfach kurz, was Sie vorhaben – wir schauen unverbindlich, wie sich das am schlausten lösen lässt.
           </p>
           <div class="callout-actions">
-            <a class="btn btn--primary" href="index.html#kontakt">Zur Kontaktbox</a>
-            <a class="btn btn--secondary" href="technik.html">Technik &amp; Systeme ansehen</a>
+            <a class="btn btn--primary" href="index.html#kontakt">Kurz &amp; unverbindlich anfragen</a>
+            <a class="btn btn--secondary" href="index.html#leistungen">Leistungen im Detail</a>
           </div>
         </div>
       </div>
@@ -228,8 +451,7 @@
       </p>
       <nav aria-label="Footer-Navigation">
         <ul class="footer-links">
-          <li><a class="footer-link" href="anwendungen.html" aria-current="page">Anwendungen</a></li>
-          <li><a class="footer-link" href="technik.html">Technik &amp; Systeme</a></li>
+          <li><a class="footer-link" href="anwendungen.html" aria-current="page">Anwendungen &amp; Technik</a></li>
           <li><a class="footer-link" href="impressum.html">Impressum</a></li>
           <li><a class="footer-link" href="datenschutz.html">Datenschutzerklärung</a></li>
         </ul>
