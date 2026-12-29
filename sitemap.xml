@@ -24,4 +24,8 @@
     <loc>https://www.weber-energiemanagement.de/anwendungen.html</loc>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://www.weber-energiemanagement.de/hems-architektur.html</loc>
+    <priority>0.85</priority>
+  </url>
 </urlset>

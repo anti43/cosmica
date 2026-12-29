@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HEMS-Referenzarchitektur | Andreas Weber – Energiemanagement &amp; Automatisierungstechnik</title>
+  <meta name="description" content="Offene 4-Schichten-Referenzarchitektur für ein lokales HEMS (Home Energy Management System) mit evcc, Home Assistant, Modbus, EEBUS/§ 14a EnWG, Peak-Shaving und WireGuard-VPN.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.weber-energiemanagement.de/hems-architektur.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://www.weber-energiemanagement.de/hems-architektur.html">
+  <meta property="og:title" content="HEMS-Referenzarchitektur | Andreas Weber">
+  <meta property="og:description" content="Lokales Home Energy Management System ohne Cloud-Zwang: 4-Schichten-Architektur mit evcc, Home Assistant, offenen Protokollen und klarer Schnittstelle für Fachbetriebe.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#hauptinhalt">Zum Inhalt springen</a>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Andreas Weber – Energiemanagement &amp; Automatisierung, Startseite">
+        <span class="brand-name">Andreas Weber</span>
+        <span class="brand-sep" aria-hidden="true">|</span>
+        <span class="brand-sub">Energiemanagement &amp; Automatisierung</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#leistungen">Leistungen</a></li>
+          <li><a class="nav-link" href="anwendungen.html" aria-current="page">Anwendungen &amp; Technik</a></li>
+          <li><a class="nav-link" href="index.html#ueber-mich">Über mich</a></li>
+          <li><a class="nav-link" href="index.html#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="index.html?thema=HEMS-Referenzarchitektur#kontakt">Anfrage senden</a>
+      </nav>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-mobile"
+        aria-label="Menü öffnen"
+      >Menü</button>
+    </div>
+
+    <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile Navigation">
+      <ul class="nav-mobile-list">
+        <li><a class="nav-mobile-link" href="index.html#leistungen">Leistungen</a></li>
+        <li><a class="nav-mobile-link" href="anwendungen.html" aria-current="page">Anwendungen &amp; Technik</a></li>
+        <li><a class="nav-mobile-link" href="index.html#ueber-mich">Über mich</a></li>
+        <li><a class="nav-mobile-link" href="index.html#faq">FAQ</a></li>
+      </ul>
+      <a class="btn btn--primary" href="index.html?thema=HEMS-Referenzarchitektur#kontakt">Anfrage senden</a>
+    </nav>
+  </header>
+
+  <main id="hauptinhalt">
+    <!-- Hero -->
+    <section class="page-hero" aria-labelledby="hems-hero-heading">
+      <div class="container">
+        <a class="breadcrumb-link" href="anwendungen.html#hems">&larr; Anwendungen &amp; Technik</a>
+
+        <div class="page-hero-grid">
+          <div class="page-hero-content">
+            <span class="page-eyebrow">Referenzarchitektur · HEMS</span>
+            <h1 id="hems-hero-heading" class="page-title">Lokales HEMS: 4-Schichten-Referenzarchitektur</h1>
+            <p class="page-subtitle">
+              Herstellerunabhängige Steuerung von Photovoltaik, Speicher, Wallbox, Wärmepumpe und dynamischen Stromtarifen – komplett lokal auf stabiler Hardware, ausfallsicher im Betrieb und ohne Hersteller-Cloud.
+            </p>
+            <div class="page-hero-actions">
+              <a class="btn btn--primary" href="index.html?thema=HEMS-Referenzarchitektur#kontakt">Konzept besprechen</a>
+              <span class="service-price-pill">Offene Standards · Zero-Cloud · Fail-Safe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Architektur-Diagramm (4 Schichten) -->
+    <section class="section" aria-labelledby="arch-diagram-heading">
+      <div class="container">
+        <div class="visual-card">
+          <div class="visual-card-head">
+            <div>
+              <h2 id="arch-diagram-heading" class="visual-card-title">1. Gesamtübersicht: Von der Feldebene bis zum sicheren Fernzugriff</h2>
+              <p class="visual-card-sub">Alle Komponenten kommunizieren lokal über offene Protokolle – der Betrieb bleibt auch bei Internetausfall vollständig erhalten.</p>
+            </div>
+          </div>
+
+          <div class="visual-stage visual-stage--dark">
+            <svg class="visual-svg" viewBox="0 0 820 430" role="img" aria-label="4-Schichten-Referenzarchitektur eines lokalen HEMS: Netzwerk und WireGuard-VPN, Software-Kern mit evcc und Home Assistant, lokale Hardware-Basis und Feld-Ebene mit Zähler, Wechselrichter, Wallbox und Wärmepumpe">
+              <!-- Layer 4: Netzwerk & Sicherheit -->
+              <rect x="14" y="14" width="792" height="76" rx="7" fill="#18222c" stroke="#314a63" stroke-width="1.3"></rect>
+              <text x="28" y="34" fill="#5794f2" font-size="10" font-weight="700" font-family="ui-monospace, monospace">SCHICHT 4 · NETZWERK, SICHERHEIT &amp; FERNZUGRIFF</text>
+
+              <rect x="28" y="44" width="235" height="36" rx="5" fill="#131a22" stroke="#2c4157"></rect>
+              <text x="42" y="66" fill="#e6e7e8" font-size="11" font-family="ui-monospace, monospace">Router / VLAN · Zero-Cloud</text>
+
+              <line x1="263" y1="62" x2="299" y2="62" stroke="#5794f2" stroke-width="2"></line>
+
+              <rect x="299" y="44" width="222" height="36" rx="5" fill="#16493f" stroke="#2d7a69"></rect>
+              <text x="410" y="66" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" font-family="ui-monospace, monospace">WireGuard VPN (verschlüsselt)</text>
+
+              <line x1="521" y1="62" x2="557" y2="62" stroke="#5794f2" stroke-width="2"></line>
+
+              <rect x="557" y="44" width="235" height="36" rx="5" fill="#131a22" stroke="#2c4157"></rect>
+              <text x="571" y="66" fill="#e6e7e8" font-size="11" font-family="ui-monospace, monospace">Smartphone · Tablet · Browser</text>
+
+              <!-- Vertical Connector 4 -> 3 -->
+              <line x1="410" y1="90" x2="410" y2="112" stroke="#5794f2" stroke-width="2"></line>
+
+              <!-- Layer 3: Software-Kern -->
+              <rect x="14" y="112" width="792" height="96" rx="7" fill="#152421" stroke="#2a5c50" stroke-width="1.3"></rect>
+              <text x="28" y="132" fill="#73bf69" font-size="10" font-weight="700" font-family="ui-monospace, monospace">SCHICHT 3 · SOFTWARE-KERN (BEST-OF-BREED, OPEN SOURCE)</text>
+
+              <rect x="28" y="142" width="352" height="54" rx="5" fill="#101c1a" stroke="#2e6b5b"></rect>
+              <text x="42" y="162" fill="#73bf69" font-size="11.5" font-weight="700" font-family="ui-monospace, monospace">evcc · Regelungskern</text>
+              <text x="42" y="182" fill="#cdd6d4" font-size="10" font-family="ui-monospace, monospace">PV-Überschuss · Speicher · Tarife · §14a / Peak-Shaving</text>
+
+              <line x1="380" y1="169" x2="440" y2="169" stroke="#73bf69" stroke-width="2"></line>
+              <rect x="389" y="158" width="42" height="22" rx="3" fill="#16493f"></rect>
+              <text x="410" y="173" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" font-family="ui-monospace, monospace">MQTT</text>
+
+              <rect x="440" y="142" width="352" height="54" rx="5" fill="#101c1a" stroke="#2e6b5b"></rect>
+              <text x="454" y="162" fill="#73bf69" font-size="11.5" font-weight="700" font-family="ui-monospace, monospace">Home Assistant · Zentrale &amp; Dashboard</text>
+              <text x="454" y="182" fill="#cdd6d4" font-size="10" font-family="ui-monospace, monospace">Visualisierung · Langzeitdaten · Wärmepumpe · Automationen</text>
+
+              <!-- Vertical Connector 3 -> 2 -->
+              <line x1="410" y1="208" x2="410" y2="230" stroke="#73bf69" stroke-width="2"></line>
+
+              <!-- Layer 2: Lokale Hardware-Basis -->
+              <rect x="14" y="230" width="792" height="68" rx="7" fill="#1f1e1a" stroke="#524938" stroke-width="1.3"></rect>
+              <text x="28" y="250" fill="#ff9830" font-size="10" font-weight="700" font-family="ui-monospace, monospace">SCHICHT 2 · LOKALE HARDWARE-BASIS (STABIL &amp; FAIL-SAFE)</text>
+
+              <rect x="28" y="258" width="246" height="30" rx="4" fill="#161512" stroke="#473f31"></rect>
+              <text x="40" y="277" fill="#e6e7e8" font-size="10.5" font-family="ui-monospace, monospace">Mini-PC (SSD) / HA Green</text>
+
+              <rect x="287" y="258" width="246" height="30" rx="4" fill="#161512" stroke="#473f31"></rect>
+              <text x="299" y="277" fill="#e6e7e8" font-size="10.5" font-family="ui-monospace, monospace">Hutschiene: Revolution Pi</text>
+
+              <rect x="546" y="258" width="246" height="30" rx="4" fill="#161512" stroke="#473f31"></rect>
+              <text x="558" y="277" fill="#e6e7e8" font-size="10.5" font-family="ui-monospace, monospace">Auto-Backup &amp; Fail-Safe-Betrieb</text>
+
+              <!-- Vertical Connectors 2 -> 1 -->
+              <line x1="115" y1="298" x2="115" y2="320" stroke="#ff9830" stroke-width="1.8"></line>
+              <line x1="312" y1="298" x2="312" y2="320" stroke="#ff9830" stroke-width="1.8"></line>
+              <line x1="508" y1="298" x2="508" y2="320" stroke="#ff9830" stroke-width="1.8"></line>
+              <line x1="705" y1="298" x2="705" y2="320" stroke="#ff9830" stroke-width="1.8"></line>
+
+              <!-- Layer 1: Feld- & Mess-Ebene -->
+              <rect x="14" y="320" width="792" height="96" rx="7" fill="#181b20" stroke="#343a44" stroke-width="1.3"></rect>
+              <text x="28" y="340" fill="#b4bec9" font-size="10" font-weight="700" font-family="ui-monospace, monospace">SCHICHT 1 · FELD- &amp; MESS-EBENE (LOKALE PROTOKOLLE)</text>
+
+              <rect x="28" y="350" width="180" height="54" rx="5" fill="#121418" stroke="#343a44"></rect>
+              <text x="40" y="370" fill="#ffffff" font-size="11" font-weight="700" font-family="ui-monospace, monospace">Smart Meter</text>
+              <text x="40" y="390" fill="#9aa5b1" font-size="9.5" font-family="ui-monospace, monospace">Modbus · IR-SML · Shelly</text>
+
+              <rect x="222" y="350" width="180" height="54" rx="5" fill="#121418" stroke="#343a44"></rect>
+              <text x="234" y="370" fill="#ffffff" font-size="11" font-weight="700" font-family="ui-monospace, monospace">PV &amp; Speicher</text>
+              <text x="234" y="390" fill="#9aa5b1" font-size="9.5" font-family="ui-monospace, monospace">Modbus TCP · SunSpec</text>
+
+              <rect x="416" y="350" width="180" height="54" rx="5" fill="#121418" stroke="#343a44"></rect>
+              <text x="428" y="370" fill="#ffffff" font-size="11" font-weight="700" font-family="ui-monospace, monospace">Wallbox</text>
+              <text x="428" y="390" fill="#9aa5b1" font-size="9.5" font-family="ui-monospace, monospace">OCPP · Modbus · 1p/3p</text>
+
+              <rect x="610" y="350" width="182" height="54" rx="5" fill="#121418" stroke="#343a44"></rect>
+              <text x="622" y="370" fill="#ffffff" font-size="11" font-weight="700" font-family="ui-monospace, monospace">Wärmepumpe / Netz</text>
+              <text x="622" y="390" fill="#9aa5b1" font-size="9.5" font-family="ui-monospace, monospace">SG-Ready · EEBUS · Relais</text>
+            </svg>
+          </div>
+
+          <div class="visual-caption">
+            <strong>Fail-Safe-Prinzip:</strong> Das HEMS optimiert und visualisiert im Hintergrund. Sollte die Steuerzentrale neu starten oder ausfallen, arbeiten Wechselrichter, Speicher, Wärmepumpe und Wallbox zuverlässig im normalen Basisbetrieb weiter.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Die 4 Schichten im Detail -->
+    <section class="section section--alt" aria-labelledby="layers-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="layers-heading" class="section-title">2. Die vier Schichten im Überblick</h2>
+          <p class="section-lead">
+            Bewährte Standard-Bausteine statt proprietärer Insellösungen – wiederholbar, dokumentiert und langfristig wartbar.
+          </p>
+        </div>
+
+        <div class="tech-grid">
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <span class="card-icon-wrap" aria-hidden="true">
+                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </span>
+              <span class="tech-num" aria-hidden="true">01</span>
+            </div>
+            <h3 class="tech-title">Feld- &amp; Mess-Ebene</h3>
+            <p class="tech-desc">
+              Echtzeit-Messwerte direkt vom Smart-Meter im Sekundentakt sowie direkte, lokale Anbindung von Wechselrichter, Speicher, Wallbox und Wärmepumpe ohne Umweg über externe Server.
+            </p>
+            <ul class="tech-tags" aria-label="Protokolle der Feldebene">
+              <li class="tech-tag">Modbus TCP/RTU</li>
+              <li class="tech-tag">SunSpec</li>
+              <li class="tech-tag">OCPP</li>
+              <li class="tech-tag">SG-Ready / EEBUS</li>
+            </ul>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <span class="card-icon-wrap" aria-hidden="true">
+                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="7" rx="1"></rect>
+                  <rect x="2" y="14" width="20" height="7" rx="1"></rect>
+                  <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                  <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+                </svg>
+              </span>
+              <span class="tech-num" aria-hidden="true">02</span>
+            </div>
+            <h3 class="tech-title">Stabile Hardware-Basis</h3>
+            <p class="tech-desc">
+              Wartungsarme, fertige Hardware mit SSD oder eMMC statt anfälliger SD-Karten – je nach Umgebung als kompakter Mini-PC, Home Assistant Green oder Hutschienen-System (Revolution Pi).
+            </p>
+            <ul class="tech-tags" aria-label="Hardware-Optionen">
+              <li class="tech-tag">Mini-PC (SSD)</li>
+              <li class="tech-tag">Home Assistant Green</li>
+              <li class="tech-tag">Revolution Pi</li>
+              <li class="tech-tag">Autom. Backups</li>
+            </ul>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <span class="card-icon-wrap" aria-hidden="true">
+                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </span>
+              <span class="tech-num" aria-hidden="true">03</span>
+            </div>
+            <h3 class="tech-title">Software-Kern (evcc + HA)</h3>
+            <p class="tech-desc">
+              evcc übernimmt die präzise Regelung von PV-Überschussladen (inkl. 1-/3-Phasen-Umschaltung), Speicher-Priorisierung, dynamischen Tarifen und Lastbegrenzung; Home Assistant liefert Dashboard, Langzeitdaten und weitere Automationen.
+            </p>
+            <ul class="tech-tags" aria-label="Software-Bausteine">
+              <li class="tech-tag">evcc</li>
+              <li class="tech-tag">Home Assistant</li>
+              <li class="tech-tag">MQTT</li>
+              <li class="tech-tag">EPEX Spot / Tibber</li>
+            </ul>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card-head">
+              <span class="card-icon-wrap" aria-hidden="true">
+                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              </span>
+              <span class="tech-num" aria-hidden="true">04</span>
+            </div>
+            <h3 class="tech-title">Netzwerk, Sicherheit &amp; Übergabe</h3>
+            <p class="tech-desc">
+              Saubere Trennung im eigenen Netz (VLAN / abgeschottetes Energie-Netz ohne Cloud-Zwang), verschlüsselter Fernzugriff per WireGuard-VPN sowie vollständige Übergabe aller Admin-Zugänge und Kurzdokumentation.
+            </p>
+            <ul class="tech-tags" aria-label="Sicherheits-Bausteine">
+              <li class="tech-tag">Zero-Cloud</li>
+              <li class="tech-tag">VLAN-Trennung</li>
+              <li class="tech-tag">WireGuard VPN</li>
+              <li class="tech-tag">Volle Admin-Rechte</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Netzdienlichkeit & Partner-Schnittstelle -->
+    <section class="section" aria-labelledby="partner-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="partner-heading" class="section-title">3. Praxis-Anforderungen &amp; Schnittstelle für Fachpartner</h2>
+          <p class="section-lead">
+            Die Architektur deckt sowohl aktuelle Netzanforderungen in Deutschland und Luxemburg als auch eine saubere Arbeitsteilung mit Elektro- und PV-Fachbetrieben ab.
+          </p>
+        </div>
+
+        <div class="compare-grid compare-grid--2">
+          <article class="compare-col">
+            <div class="compare-head">
+              <h3 class="compare-title">Netzdienlichkeit &amp; Tarife (DE &amp; LU)</h3>
+              <span class="compare-pill compare-pill--ok">Zukunftssicher</span>
+            </div>
+            <p class="compare-note" style="margin-top: 0;">
+              <strong>Deutschland (§&nbsp;14a&nbsp;EnWG):</strong> Steuerbare Verbrauchseinrichtungen (&gt;&nbsp;4,2&nbsp;kW) werden per EEBUS oder Relais intelligent gedimmt – inklusive Anrechnung der eigenen PV-Erzeugung statt harter Abschaltung.
+            </p>
+            <p class="compare-note">
+              <strong>Luxemburg (Referenzleistung / Peak-Shaving):</strong> Gleichzeitige Lastspitzen durch Wallbox, Speicher und Wärmepumpe lassen sich lokal begrenzen, um teure Leistungsspitzen zu vermeiden.
+            </p>
+            <p class="compare-note">
+              <strong>Dynamische Stromtarife:</strong> Automatische Ladeplanung für E-Auto und Speicher zu günstigen Börsenstromstunden – besonders wertvoll im Winterhalbjahr.
+            </p>
+          </article>
+
+          <article class="compare-col compare-col--featured">
+            <div class="compare-head">
+              <h3 class="compare-title">Klare Arbeitsteilung mit Fachbetrieben</h3>
+              <span class="compare-pill compare-pill--ok">Keine Konkurrenz</span>
+            </div>
+            <p class="compare-note" style="margin-top: 0;">
+              <strong>Elektro- / PV-Fachbetrieb:</strong> Liefert und installiert Wechselrichter, Speicher, Zähler, Wallbox, Wärmepumpe sowie die notwendigen Netzwerk-, Modbus- oder SG-Ready-Leitungen.
+            </p>
+            <p class="compare-note">
+              <strong>HEMS-Integration (Andreas Weber):</strong> Liefert vorab eine klare Schnittstellen-Checkliste, übernimmt Software-Einrichtung, Parametrierung, VPN-Absicherung, Dokumentation und Kundenübergabe.
+            </p>
+            <p class="compare-note">
+              <strong>Vorteil für Partner:</strong> Kein Hardware-Wettbewerb, keine Elektroinstallation – und der Fachbetrieb hat keinen dauerhaften Software-Support an der Backe.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Callout CTA -->
+    <section class="section section--alt" aria-label="HEMS-Konzept besprechen">
+      <div class="container">
+        <div class="callout-box">
+          <p class="callout-text">
+            Sie planen ein eigenes HEMS-Projekt oder suchen als Elektro-, PV- oder Beratungsbetrieb einen verlässlichen Partner für die lokale Software- und Schnittstellenseite? Lassen Sie uns gerne unverbindlich sprechen.
+          </p>
+          <div class="callout-actions">
+            <a class="btn btn--primary" href="index.html?thema=HEMS-Referenzarchitektur#kontakt">Gespräch anfragen</a>
+            <a class="btn btn--secondary" href="anwendungen.html">Zurück zu Anwendungen &amp; Technik</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; 2027 Andreas Weber – Energiemanagement &amp; Automatisierungstechnik | Trier
+      </p>
+      <nav aria-label="Footer-Navigation">
+        <ul class="footer-links">
+          <li><a class="footer-link" href="anwendungen.html">Anwendungen &amp; Technik</a></li>
+          <li><a class="footer-link" href="impressum.html">Impressum</a></li>
+          <li><a class="footer-link" href="datenschutz.html">Datenschutzerklärung</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
