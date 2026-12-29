@@ -184,102 +184,160 @@
     <section class="section section--alt" aria-labelledby="layers-heading">
       <div class="container">
         <div class="section-head">
-          <h2 id="layers-heading" class="section-title">2. Die vier Schichten im Überblick</h2>
+          <h2 id="layers-heading" class="section-title">2. Die vier Schichten in der Praxis</h2>
           <p class="section-lead">
             Bewährte Standard-Bausteine statt proprietärer Insellösungen – wiederholbar, dokumentiert und langfristig wartbar.
           </p>
         </div>
 
-        <div class="tech-grid">
-          <article class="tech-card">
-            <div class="tech-card-head">
-              <span class="card-icon-wrap" aria-hidden="true">
-                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-                </svg>
-              </span>
-              <span class="tech-num" aria-hidden="true">01</span>
+        <figure class="tech-banner">
+          <img
+            class="tech-banner-img"
+            src="assets/hems-technikraum.jpg"
+            alt="Moderner Technikraum mit Hybrid-Wechselrichter, modularem Batteriespeicher, Zählerschrank und Hutschienen-Gateway"
+            width="1280"
+            height="720"
+            loading="lazy"
+          >
+          <figcaption class="tech-banner-caption">
+            <strong>Typischer Technikraum in der Praxis:</strong> Wechselrichter, Speicher, Zählerschrank und lokale Steuerung greifen direkt im eigenen Netz ineinander – sauber verkabelt und ohne Hersteller-Cloud.
+          </figcaption>
+        </figure>
+
+        <div class="use-cases-grid">
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/hems-waermepumpe-wallbox.jpg"
+                alt="Einfamilienhaus mit PV-Anlage auf dem Dach, Luft-Wasser-Wärmepumpe an der Hauswand und E-Auto an der Wallbox unter dem Carport"
+                width="960"
+                height="540"
+                loading="lazy"
+              >
             </div>
-            <h3 class="tech-title">Feld- &amp; Mess-Ebene</h3>
-            <p class="tech-desc">
-              Echtzeit-Messwerte direkt vom Smart-Meter im Sekundentakt sowie direkte, lokale Anbindung von Wechselrichter, Speicher, Wallbox und Wärmepumpe ohne Umweg über externe Server.
-            </p>
-            <ul class="tech-tags" aria-label="Protokolle der Feldebene">
-              <li class="tech-tag">Modbus TCP/RTU</li>
-              <li class="tech-tag">SunSpec</li>
-              <li class="tech-tag">OCPP</li>
-              <li class="tech-tag">SG-Ready / EEBUS</li>
-            </ul>
+            <div class="use-case-body">
+              <div class="tech-card-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                  </svg>
+                </span>
+                <span class="tech-num" aria-hidden="true">Schicht 01</span>
+              </div>
+              <h3 class="use-case-title">Feld- &amp; Mess-Ebene</h3>
+              <p class="use-case-desc">
+                Echtzeit-Messwerte direkt vom Smart-Meter im Sekundentakt sowie direkte, lokale Anbindung von Wechselrichter, Speicher, Wallbox und Wärmepumpe ohne Umweg über externe Server.
+              </p>
+              <ul class="tech-tags" aria-label="Protokolle der Feldebene">
+                <li class="tech-tag">Modbus TCP/RTU</li>
+                <li class="tech-tag">SunSpec</li>
+                <li class="tech-tag">OCPP</li>
+                <li class="tech-tag">SG-Ready / EEBUS</li>
+              </ul>
+            </div>
           </article>
 
-          <article class="tech-card">
-            <div class="tech-card-head">
-              <span class="card-icon-wrap" aria-hidden="true">
-                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="3" width="20" height="7" rx="1"></rect>
-                  <rect x="2" y="14" width="20" height="7" rx="1"></rect>
-                  <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
-                  <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
-                </svg>
-              </span>
-              <span class="tech-num" aria-hidden="true">02</span>
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/technik-systeme.jpg"
+                alt="Kompakter Mini-PC, Hutschienen-Industriesteuerung, Funksensoren und Tablet mit lokalem Energie-Dashboard"
+                width="960"
+                height="540"
+                loading="lazy"
+              >
             </div>
-            <h3 class="tech-title">Stabile Hardware-Basis</h3>
-            <p class="tech-desc">
-              Wartungsarme, fertige Hardware mit SSD oder eMMC statt anfälliger SD-Karten – je nach Umgebung als kompakter Mini-PC, Home Assistant Green oder Hutschienen-System (Revolution Pi).
-            </p>
-            <ul class="tech-tags" aria-label="Hardware-Optionen">
-              <li class="tech-tag">Mini-PC (SSD)</li>
-              <li class="tech-tag">Home Assistant Green</li>
-              <li class="tech-tag">Revolution Pi</li>
-              <li class="tech-tag">Autom. Backups</li>
-            </ul>
+            <div class="use-case-body">
+              <div class="tech-card-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="7" rx="1"></rect>
+                    <rect x="2" y="14" width="20" height="7" rx="1"></rect>
+                    <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                    <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+                  </svg>
+                </span>
+                <span class="tech-num" aria-hidden="true">Schicht 02</span>
+              </div>
+              <h3 class="use-case-title">Stabile Hardware-Basis</h3>
+              <p class="use-case-desc">
+                Wartungsarme, fertige Hardware mit SSD oder eMMC statt anfälliger SD-Karten – je nach Umgebung als kompakter Mini-PC, Home Assistant Green oder Hutschienen-System (Revolution Pi).
+              </p>
+              <ul class="tech-tags" aria-label="Hardware-Optionen">
+                <li class="tech-tag">Mini-PC (SSD)</li>
+                <li class="tech-tag">Home Assistant Green</li>
+                <li class="tech-tag">Revolution Pi</li>
+                <li class="tech-tag">Autom. Backups</li>
+              </ul>
+            </div>
           </article>
 
-          <article class="tech-card">
-            <div class="tech-card-head">
-              <span class="card-icon-wrap" aria-hidden="true">
-                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="3" width="7" height="7"></rect>
-                  <rect x="14" y="3" width="7" height="7"></rect>
-                  <rect x="14" y="14" width="7" height="7"></rect>
-                  <rect x="3" y="14" width="7" height="7"></rect>
-                </svg>
-              </span>
-              <span class="tech-num" aria-hidden="true">03</span>
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/praxis-lokales-dashboard.jpg"
+                alt="Tablet mit lokalem Energie-Dashboard neben kompaktem Mini-PC und Router auf einem Schreibtisch"
+                width="960"
+                height="540"
+                loading="lazy"
+              >
             </div>
-            <h3 class="tech-title">Software-Kern (evcc + HA)</h3>
-            <p class="tech-desc">
-              evcc übernimmt die präzise Regelung von PV-Überschussladen (inkl. 1-/3-Phasen-Umschaltung), Speicher-Priorisierung, dynamischen Tarifen und Lastbegrenzung; Home Assistant liefert Dashboard, Langzeitdaten und weitere Automationen.
-            </p>
-            <ul class="tech-tags" aria-label="Software-Bausteine">
-              <li class="tech-tag">evcc</li>
-              <li class="tech-tag">Home Assistant</li>
-              <li class="tech-tag">MQTT</li>
-              <li class="tech-tag">EPEX Spot / Tibber</li>
-            </ul>
+            <div class="use-case-body">
+              <div class="tech-card-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                  </svg>
+                </span>
+                <span class="tech-num" aria-hidden="true">Schicht 03</span>
+              </div>
+              <h3 class="use-case-title">Software-Kern (evcc + HA)</h3>
+              <p class="use-case-desc">
+                evcc übernimmt die präzise Regelung von PV-Überschussladen (inkl. 1-/3-Phasen-Umschaltung), Speicher-Priorisierung, dynamischen Tarifen und Lastbegrenzung; Home Assistant liefert Dashboard, Langzeitdaten und Automationen.
+              </p>
+              <ul class="tech-tags" aria-label="Software-Bausteine">
+                <li class="tech-tag">evcc</li>
+                <li class="tech-tag">Home Assistant</li>
+                <li class="tech-tag">MQTT</li>
+                <li class="tech-tag">EPEX Spot / Tibber</li>
+              </ul>
+            </div>
           </article>
 
-          <article class="tech-card">
-            <div class="tech-card-head">
-              <span class="card-icon-wrap" aria-hidden="true">
-                <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                  <polyline points="9 12 11 14 15 10"></polyline>
-                </svg>
-              </span>
-              <span class="tech-num" aria-hidden="true">04</span>
+          <article class="use-case-card use-case-card--media">
+            <div class="use-case-media">
+              <img
+                src="assets/hems-netzwerk-vpn.jpg"
+                alt="Kompakter Netzwerk-Aufbau mit Managed Switch, Router, farblich getrennter VLAN-Verkabelung und lüfterlosem Mini-PC"
+                width="960"
+                height="540"
+                loading="lazy"
+              >
             </div>
-            <h3 class="tech-title">Netzwerk, Sicherheit &amp; Übergabe</h3>
-            <p class="tech-desc">
-              Saubere Trennung im eigenen Netz (VLAN / abgeschottetes Energie-Netz ohne Cloud-Zwang), verschlüsselter Fernzugriff per WireGuard-VPN sowie vollständige Übergabe aller Admin-Zugänge und Kurzdokumentation.
-            </p>
-            <ul class="tech-tags" aria-label="Sicherheits-Bausteine">
-              <li class="tech-tag">Zero-Cloud</li>
-              <li class="tech-tag">VLAN-Trennung</li>
-              <li class="tech-tag">WireGuard VPN</li>
-              <li class="tech-tag">Volle Admin-Rechte</li>
-            </ul>
+            <div class="use-case-body">
+              <div class="tech-card-head">
+                <span class="card-icon-wrap card-icon-wrap--sm" aria-hidden="true">
+                  <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <polyline points="9 12 11 14 15 10"></polyline>
+                  </svg>
+                </span>
+                <span class="tech-num" aria-hidden="true">Schicht 04</span>
+              </div>
+              <h3 class="use-case-title">Netzwerk, Sicherheit &amp; Übergabe</h3>
+              <p class="use-case-desc">
+                Saubere Trennung im eigenen Netz (VLAN / abgeschottetes Energie-Netz ohne Cloud-Zwang), verschlüsselter Fernzugriff per WireGuard-VPN sowie vollständige Übergabe aller Admin-Zugänge und Kurzdokumentation.
+              </p>
+              <ul class="tech-tags" aria-label="Sicherheits-Bausteine">
+                <li class="tech-tag">Zero-Cloud</li>
+                <li class="tech-tag">VLAN-Trennung</li>
+                <li class="tech-tag">WireGuard VPN</li>
+                <li class="tech-tag">Volle Admin-Rechte</li>
+              </ul>
+            </div>
           </article>
         </div>
       </div>
