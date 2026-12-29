@@ -658,10 +658,36 @@ p:last-child {
   background: linear-gradient(135deg, #f3f6f9 0%, #f7f5ef 100%);
 }
 
+.service-visual--security {
+  background: linear-gradient(135deg, #131c24 0%, #162a28 100%);
+  border-bottom-color: #24363a;
+}
+
 .service-visual-svg {
   width: 100%;
   height: auto;
   display: block;
+}
+
+@media (min-width: 768px) {
+  .service-card--wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(280px, 420px) 1fr;
+    align-items: stretch;
+  }
+
+  .service-card--wide .service-visual {
+    border-bottom: none;
+    border-right: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    padding: 1.25rem 1.35rem;
+  }
+
+  .service-card--wide .service-visual--security {
+    border-right-color: #24363a;
+  }
 }
 
 .service-card-body {
