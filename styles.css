@@ -834,6 +834,10 @@ p:last-child {
     grid-template-columns: repeat(3, 1fr);
     gap: 1.75rem;
   }
+
+  .zero-cloud-points--2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 .zero-cloud-point {
